@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T15:20:29.457299+00:00",
-  "total": 1681,
+  "updated": "2026-11-29T15:22:43.894417+00:00",
+  "total": 1680,
   "deals": [
     {
       "store": "Asda",
@@ -140,7 +140,7 @@
     {
       "store": "Asda",
       "category": "spirits",
-      "title": "The Glenlivet 12 Year Old Single Malt Scotch Whisky 70cl",
+      "title": "The Glenlivet 12 Year Old Single Malt Scotch Whisky 40% ABV 70cl",
       "price": "£30.00",
       "promotion": "Now £30.00, Was £44.50",
       "saving": 14.5,
@@ -689,7 +689,7 @@
     {
       "store": "Asda",
       "category": "spirits",
-      "title": "The Glenlivet Founders Reserve Single Malt Scotch Whisky 70cl",
+      "title": "The Glenlivet Founder's Reserve Single Malt Scotch Whisky 40% ABV 70cl",
       "price": "£26.00",
       "promotion": "Now £26.00, Was £36.00",
       "saving": 10.0,
@@ -14797,15 +14797,6 @@
       "promotion": "Now £2.75, Was £2.98",
       "saving": 0.23,
       "link": "https://www.asda.com/groceries/product/x/x/7156278"
-    },
-    {
-      "store": "Asda",
-      "category": "beer",
-      "title": "Bass Pale Ale 500ml",
-      "price": "£1.97",
-      "promotion": "Any 4 for £7",
-      "saving": 0.22,
-      "link": "https://www.asda.com/groceries/product/x/x/9263712"
     },
     {
       "store": "Asda",
