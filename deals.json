@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T18:53:23.882933+00:00",
-  "total": 1634,
+  "updated": "2026-12-02T01:52:47.637771+00:00",
+  "total": 1640,
   "deals": [
     {
       "store": "Asda",
@@ -347,15 +347,6 @@
     {
       "store": "Morrisons",
       "category": "spirits",
-      "title": "Bushmills 12 Year Old Single Malt Irish Whiskey ",
-      "price": "£42.50",
-      "promotion": "£30.00 - More Card Price",
-      "saving": 12.5,
-      "link": "https://groceries.morrisons.com/products/bushmills-12-year-old-single-malt-irish-whiskey/115456876"
-    },
-    {
-      "store": "Morrisons",
-      "category": "spirits",
       "title": "Jura Cognac Cask 70CL",
       "price": "£40.50",
       "promotion": "£28.00 - More Card Price",
@@ -482,6 +473,15 @@
     {
       "store": "Morrisons",
       "category": "spirits",
+      "title": "Bushmills Malt Whiskey 16 Year Old  70cl",
+      "price": "£76.50",
+      "promotion": "£65.00 - More Card Price",
+      "saving": 11.5,
+      "link": "https://groceries.morrisons.com/products/bushmills-malt-whiskey-16-year-old-70cl/116160591"
+    },
+    {
+      "store": "Morrisons",
+      "category": "spirits",
       "title": "Old Pulteney 12 Year Old Malt Single Malt Scotch Whisky ",
       "price": "£38.00",
       "promotion": "Now £26.50, Was £38",
@@ -572,11 +572,11 @@
     {
       "store": "Morrisons",
       "category": "spirits",
-      "title": "Maker's Mark Kentucky Straight Bourbon Whisky 70CL",
-      "price": "£35.00",
-      "promotion": "£24.50 - More Card Price",
-      "saving": 10.5,
-      "link": "https://groceries.morrisons.com/products/maker-s-mark-kentucky-straight-bourbon-whisky-70cl/108448798"
+      "title": "Maestro Dobel Humito Tequila 40% Abv  70cl",
+      "price": "£59.40",
+      "promotion": "£49.00 - More Card Price",
+      "saving": 10.4,
+      "link": "https://groceries.morrisons.com/products/maestro-dobel-humito-tequila-40-abv-70cl/116160313"
     },
     {
       "store": "Morrisons",
@@ -822,6 +822,15 @@
       "link": "https://groceries.morrisons.com/products/aberlour-12-year-old-speyside-single-malt-scotch-whisky/107348066"
     },
     {
+      "store": "Morrisons",
+      "category": "spirits",
+      "title": "1800 Reposado Tequila 38% Abv  70cl",
+      "price": "£38.00",
+      "promotion": "£29.00 - More Card Price",
+      "saving": 9.0,
+      "link": "https://groceries.morrisons.com/products/1800-reposado-tequila-38-abv-70cl/116160381"
+    },
+    {
       "store": "Asda",
       "category": "spirits",
       "title": "Buffalo Trace Whiskey Kentucky Straight Bourbon 70cl (40% ABV)",
@@ -932,6 +941,15 @@
     {
       "store": "Morrisons",
       "category": "spirits",
+      "title": "1800 Anejo Tequila 38% Abv  70cl",
+      "price": "£48.60",
+      "promotion": "£40.00 - More Card Price",
+      "saving": 8.6,
+      "link": "https://groceries.morrisons.com/products/1800-anejo-tequila-38-abv-70cl/116160410"
+    },
+    {
+      "store": "Morrisons",
+      "category": "spirits",
       "title": "Ballantine's Finest Blended Scotch Whisky",
       "price": "£26.50",
       "promotion": "£18.00 - More Card Price",
@@ -1009,6 +1027,15 @@
       "promotion": "£9.97 - More Card Price",
       "saving": 8.03,
       "link": "https://groceries.morrisons.com/products/stella-artois-belgium-premium-lager-beer-18-x-330ml/115249412"
+    },
+    {
+      "store": "Morrisons",
+      "category": "spirits",
+      "title": "1800 Coconut Tequila 35% Abv   70cl",
+      "price": "£38.00",
+      "promotion": "£30.00 - More Card Price",
+      "saving": 8.0,
+      "link": "https://groceries.morrisons.com/products/1800-coconut-tequila-35-abv-70cl/116160508"
     },
     {
       "store": "Morrisons",
@@ -1126,6 +1153,15 @@
       "promotion": "£20.00 - More Card Price",
       "saving": 8.0,
       "link": "https://groceries.morrisons.com/products/nemiroff-de-luxe-vodka/114207253"
+    },
+    {
+      "store": "Morrisons",
+      "category": "spirits",
+      "title": "The Kraken Black Spiced Rum 1L",
+      "price": "£37.00",
+      "promotion": "£29.00 - More Card Price",
+      "saving": 8.0,
+      "link": "https://groceries.morrisons.com/products/the-kraken-black-spiced-rum-1l/116160444"
     },
     {
       "store": "Morrisons",
@@ -1256,11 +1292,11 @@
     {
       "store": "Morrisons",
       "category": "beer",
-      "title": "Budweiser Lager Beer Bottles  20 x 300ml",
+      "title": "Guinness Draught Stout Beer 4.1% vol Cans 12 x 440ml",
       "price": "£17.00",
       "promotion": "£9.97 - More Card Price",
       "saving": 7.03,
-      "link": "https://groceries.morrisons.com/products/budweiser-lager-beer-bottles-20-x-300ml/109710161"
+      "link": "https://groceries.morrisons.com/products/guinness-draught-stout-beer-4-1-vol-cans-12-x-440ml/113290307"
     },
     {
       "store": "Morrisons",
@@ -1279,6 +1315,15 @@
       "promotion": "£5.97 - More Card Price",
       "saving": 7.03,
       "link": "https://groceries.morrisons.com/products/relais-du-roi-principaute-d-orange-rouge/114293235"
+    },
+    {
+      "store": "Morrisons",
+      "category": "spirits",
+      "title": "1800 Blanco Tequila 38% Abv 70cl",
+      "price": "£35.00",
+      "promotion": "£28.00 - More Card Price",
+      "saving": 7.0,
+      "link": "https://groceries.morrisons.com/products/1800-blanco-tequila-38-abv-70cl/116160567"
     },
     {
       "store": "Morrisons",
@@ -1369,6 +1414,15 @@
       "promotion": "£23.00 - More Card Price",
       "saving": 7.0,
       "link": "https://groceries.morrisons.com/products/olmeca-altos-reposado-tequila-70cl/115956011"
+    },
+    {
+      "store": "Morrisons",
+      "category": "spirits",
+      "title": "The Sexton Single Malt Irish Whiskey 40% Abv  70cl",
+      "price": "£32.00",
+      "promotion": "£25.00 - More Card Price",
+      "saving": 7.0,
+      "link": "https://groceries.morrisons.com/products/the-sexton-single-malt-irish-whiskey-40-abv-70cl/116160292"
     },
     {
       "store": "Asda",
@@ -1470,15 +1524,6 @@
       "link": "https://groceries.morrisons.com/products/kahlua-coffee-liqueur-1l/114218761"
     },
     {
-      "store": "Morrisons",
-      "category": "spirits",
-      "title": "Tanqueray No. Ten Gin 70cl",
-      "price": "£35.50",
-      "promotion": "£29.00 - More Card Price",
-      "saving": 6.5,
-      "link": "https://groceries.morrisons.com/products/tanqueray-no-ten-gin-70cl/107346466"
-    },
-    {
       "store": "Asda",
       "category": "spirits",
       "title": "Tequila Rose Strawberry Cream Liqueur with 100cl (15% ABV)",
@@ -1544,7 +1589,7 @@
     {
       "store": "Asda",
       "category": "spirits",
-      "title": "Tia Maria Cold Brew Coffee Liqueur 700ml",
+      "title": "Tia Maria Cold Brew Coffee Liqueur 700 ml",
       "price": "£12.00",
       "promotion": "Now £12.00, Was £18.25",
       "saving": 6.25,
@@ -1904,15 +1949,6 @@
     {
       "store": "Morrisons",
       "category": "spirits",
-      "title": "Lamb's Spiced Rum 1L",
-      "price": "£24.00",
-      "promotion": "£18.50 - More Card Price",
-      "saving": 5.5,
-      "link": "https://groceries.morrisons.com/products/lamb-s-spiced-rum-1l/111369177"
-    },
-    {
-      "store": "Morrisons",
-      "category": "spirits",
       "title": "Langs Banana Rum 70CL",
       "price": "£27.00",
       "promotion": "£21.50 - More Card Price",
@@ -2089,6 +2125,15 @@
       "promotion": "£29.00 - More Card Price",
       "saving": 5.0,
       "link": "https://groceries.morrisons.com/products/au-vodka-blue-raspberry-flavour/111914500"
+    },
+    {
+      "store": "Morrisons",
+      "category": "beer",
+      "title": "Budweiser Lager Beer Bottles  20 x 300ml",
+      "price": "£17.00",
+      "promotion": "Now £12, Was £17",
+      "saving": 5.0,
+      "link": "https://groceries.morrisons.com/products/budweiser-lager-beer-bottles-20-x-300ml/109710161"
     },
     {
       "store": "Morrisons",
@@ -2665,15 +2710,6 @@
       "promotion": "Now £10.00, Was £14.00",
       "saving": 4.0,
       "link": "https://www.asda.com/groceries/product/x/x/9354717"
-    },
-    {
-      "store": "Asda",
-      "category": "spirits",
-      "title": "Disaronno Originale Amaretto Liqueur 1L",
-      "price": "£23.00",
-      "promotion": "Now £23.00, Was £27.00",
-      "saving": 4.0,
-      "link": "https://www.asda.com/groceries/product/x/x/4781222"
     },
     {
       "store": "Asda",
@@ -3790,15 +3826,6 @@
       "promotion": "Buy 2 for £20",
       "saving": 3.0,
       "link": "https://groceries.morrisons.com/products/foster-s-lager-beer-can-18-x-440ml/115868627"
-    },
-    {
-      "store": "Morrisons",
-      "category": "spirits",
-      "title": "Gordon's Sloe Flavoured Gin 70cl",
-      "price": "£21.00",
-      "promotion": "£18.00 - More Card Price",
-      "saving": 3.0,
-      "link": "https://groceries.morrisons.com/products/gordon-s-sloe-flavoured-gin-70cl/101525527"
     },
     {
       "store": "Morrisons",
@@ -7617,15 +7644,6 @@
       "link": "https://groceries.morrisons.com/products/savano-moscow-mule-can-10-abv-200ml/116527550"
     },
     {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Tiny Rebel Cwtch Welsh Ale 4 x 440ml",
-      "price": "£6.75",
-      "promotion": "Now £5.27, Was £6.75",
-      "saving": 1.48,
-      "link": "https://groceries.morrisons.com/products/tiny-rebel-cwtch-welsh-ale-4-x-440ml/116135151"
-    },
-    {
       "store": "Asda",
       "category": "other",
       "title": "Funkin Nitro Cocktails Blue Raspberry Martini 200ml",
@@ -9859,6 +9877,15 @@
     },
     {
       "store": "Morrisons",
+      "category": "other",
+      "title": "The London Essence Co. Indian Tonic Water Cans",
+      "price": "£4.00",
+      "promotion": "Now £3, Was £4",
+      "saving": 1.0,
+      "link": "https://groceries.morrisons.com/products/the-london-essence-co-indian-tonic-water-cans/111550478"
+    },
+    {
+      "store": "Morrisons",
       "category": "beer",
       "title": "Thornbridge Jaipur India Pale Ale Cans 4x330ml",
       "price": "£6.25",
@@ -10445,6 +10472,15 @@
     {
       "store": "Morrisons",
       "category": "other",
+      "title": "Schweppes Slimline Tonic Water ",
+      "price": "£1.90",
+      "promotion": "Now £1, Was £1.90",
+      "saving": 0.9,
+      "link": "https://groceries.morrisons.com/products/schweppes-slimline-tonic-water/100159422"
+    },
+    {
+      "store": "Morrisons",
+      "category": "other",
       "title": "Singha 630ml",
       "price": "£2.90",
       "promotion": "Buy 4 for £8",
@@ -10828,15 +10864,6 @@
       "promotion": "Buy 4 for £8",
       "saving": 0.85,
       "link": "https://groceries.morrisons.com/products/menabrea-premium-lager/108919490"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Morrisons The Best Freshly Squeezed Orange Juice with Bits",
-      "price": "£3.40",
-      "promotion": "Save 25%, was £3.40",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/morrisons-the-best-freshly-squeezed-orange-juice-with-bits/104724855"
     },
     {
       "store": "Morrisons",
@@ -11415,6 +11442,15 @@
       "link": "https://groceries.morrisons.com/products/sandford-orchards-shaky-bridge/114150955"
     },
     {
+      "store": "Morrisons",
+      "category": "other",
+      "title": "Sangre De Toro 0%",
+      "price": "£4.25",
+      "promotion": "Now £3.50, Was £4.25",
+      "saving": 0.75,
+      "link": "https://groceries.morrisons.com/products/sangre-de-toro-0/115480809"
+    },
+    {
       "store": "Asda",
       "category": "beer",
       "title": "Shepherd Neame Kentish Strong Ale 500ml",
@@ -11476,6 +11512,15 @@
       "promotion": "Now £5.50, Was £6.25",
       "saving": 0.75,
       "link": "https://www.asda.com/groceries/product/x/x/6125410"
+    },
+    {
+      "store": "Morrisons",
+      "category": "other",
+      "title": "Vina Sol Original 0% ",
+      "price": "£4.25",
+      "promotion": "Now £3.50, Was £4.25",
+      "saving": 0.75,
+      "link": "https://groceries.morrisons.com/products/vina-sol-original-0/115481043"
     },
     {
       "store": "Asda",
@@ -12432,6 +12477,15 @@
       "link": "https://groceries.morrisons.com/products/captain-morgan-original-spiced-gold-with-pepsi-max/114294713"
     },
     {
+      "store": "Morrisons",
+      "category": "other",
+      "title": "Coca-Cola Cherry 8 x 330ml",
+      "price": "£5.59",
+      "promotion": "Now £5, Was £5.59",
+      "saving": 0.59,
+      "link": "https://groceries.morrisons.com/products/coca-cola-cherry-8-x-330ml/112803043"
+    },
+    {
       "store": "Asda",
       "category": "beer",
       "title": "Heineken Original Premium Lager Beer 5% ABV Large Bottle 650ml",
@@ -12461,20 +12515,20 @@
     {
       "store": "Asda",
       "category": "beer",
+      "title": "Kopparberg Premium Cider Strawberry & Lime 500ml",
+      "price": "£2.34",
+      "promotion": "Any 4 for £7",
+      "saving": 0.59,
+      "link": "https://www.asda.com/groceries/product/x/x/3640621"
+    },
+    {
+      "store": "Asda",
+      "category": "beer",
       "title": "Kopparberg Premium Cider with Mixed Fruit 500ml",
       "price": "£2.34",
       "promotion": "Any 4 for £7",
       "saving": 0.59,
       "link": "https://www.asda.com/groceries/product/x/x/2699197"
-    },
-    {
-      "store": "Asda",
-      "category": "beer",
-      "title": "Kopparberg Premium Cider with Strawberry & Lime 500ml",
-      "price": "£2.34",
-      "promotion": "Any 4 for £7",
-      "saving": 0.59,
-      "link": "https://www.asda.com/groceries/product/x/x/3640621"
     },
     {
       "store": "Asda",
