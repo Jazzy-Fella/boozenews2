@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T15:27:08.842165+00:00",
-  "total": 1652,
+  "updated": "2026-12-06T15:29:21.067149+00:00",
+  "total": 1647,
   "deals": [
     {
       "store": "Asda",
@@ -172,15 +172,6 @@
       "promotion": "Now £22, Was £36",
       "saving": 14.0,
       "link": "https://groceries.morrisons.com/products/johnnie-walker-black-label-blended-scotch-whisky-40-vol-70cl/102888426"
-    },
-    {
-      "store": "Morrisons",
-      "category": "spirits",
-      "title": "Laphroaig Islay Single Malt Scotch Whisky",
-      "price": "£37.00",
-      "promotion": "Now £23, Was £37",
-      "saving": 14.0,
-      "link": "https://groceries.morrisons.com/products/laphroaig-islay-single-malt-scotch-whisky/106861626"
     },
     {
       "store": "Morrisons",
@@ -370,15 +361,6 @@
       "promotion": "£20.00 - More Card Price",
       "saving": 12.0,
       "link": "https://groceries.morrisons.com/products/bolney-classic-cuvee/114473084"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Carlsberg Pilsner 24X440ml",
-      "price": "£24.00",
-      "promotion": "Now £12, Was £24",
-      "saving": 12.0,
-      "link": "https://groceries.morrisons.com/products/carlsberg-pilsner-24x440ml/115109233"
     },
     {
       "store": "Morrisons",
@@ -1983,6 +1965,15 @@
       "link": "https://groceries.morrisons.com/products/glen-moray-single-malt-scotch-whisky/101545237"
     },
     {
+      "store": "Asda",
+      "category": "spirits",
+      "title": "Gordon's Gordon’s Special Dry London Gin 37.5% vol 1L",
+      "price": "£18.50",
+      "promotion": "Now £18.50, Was £24.00",
+      "saving": 5.5,
+      "link": "https://www.asda.com/groceries/product/x/x/2230"
+    },
+    {
       "store": "Morrisons",
       "category": "other",
       "title": "Gordon's Premium Pink Spirit Drink ",
@@ -1990,15 +1981,6 @@
       "promotion": "Now £21.50, Was £27",
       "saving": 5.5,
       "link": "https://groceries.morrisons.com/products/gordon-s-premium-pink-spirit-drink/114205338"
-    },
-    {
-      "store": "Asda",
-      "category": "spirits",
-      "title": "Gordon's Special Dry London Gin 37.5% vol 1L",
-      "price": "£18.50",
-      "promotion": "Now £18.50, Was £24.00",
-      "saving": 5.5,
-      "link": "https://www.asda.com/groceries/product/x/x/2230"
     },
     {
       "store": "Morrisons",
@@ -2262,6 +2244,15 @@
       "link": "https://www.asda.com/groceries/product/x/x/7439347"
     },
     {
+      "store": "Morrisons",
+      "category": "beer",
+      "title": "Guinness Draught Cans",
+      "price": "£15.00",
+      "promotion": "Now £10, Was £15",
+      "saving": 5.0,
+      "link": "https://groceries.morrisons.com/products/guinness-draught-cans/101576199"
+    },
+    {
       "store": "Asda",
       "category": "other",
       "title": "Guinness ™ NitroSurge™ Device - Easy to Use - Portable - Re-chargeable - Use with NitroSurge™ Cans",
@@ -2395,15 +2386,6 @@
       "promotion": "Now £12.00, Was £16.75",
       "saving": 4.75,
       "link": "https://www.asda.com/groceries/product/x/x/9339503"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Beavertown Neck Oil Session Ipa 10x330ml",
-      "price": "£16.75",
-      "promotion": "Now £12, Was £16.75",
-      "saving": 4.75,
-      "link": "https://groceries.morrisons.com/products/beavertown-neck-oil-session-ipa-10x330ml/112524108"
     },
     {
       "store": "Morrisons",
@@ -4496,15 +4478,6 @@
     {
       "store": "Morrisons",
       "category": "beer",
-      "title": "Inch's Cloudy Cider 10x440ml",
-      "price": "£11.75",
-      "promotion": "Now £9, Was £11.75",
-      "saving": 2.75,
-      "link": "https://groceries.morrisons.com/products/inch-s-cloudy-cider-10x440ml/115074780"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
       "title": "Old Speckled Hen Ale 10x440ml",
       "price": "£12.75",
       "promotion": "Buy 2 for £20",
@@ -6528,15 +6501,6 @@
       "link": "https://groceries.morrisons.com/products/tequila-rose-and-shot-glasses-gift-set-2-x-50ml/113447757"
     },
     {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Thatchers Gold Medium Dry Cider Cans 10x440ml",
-      "price": "£11.00",
-      "promotion": "Now £9, Was £11",
-      "saving": 2.0,
-      "link": "https://groceries.morrisons.com/products/thatchers-gold-medium-dry-cider-cans-10x440ml/105790070"
-    },
-    {
       "store": "Asda",
       "category": "other",
       "title": "The Kraken Black Spiced & Cola 330ml",
@@ -7831,15 +7795,6 @@
       "promotion": "Now £6, Was £7.50",
       "saving": 1.5,
       "link": "https://groceries.morrisons.com/products/peroni-nastro-azzurro-bottled-beer-lager-bottles-4x330ml/112616889"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Peroni Nastro Azzurro Cans 4x440ml",
-      "price": "£7.75",
-      "promotion": "Now £6.25, Was £7.75",
-      "saving": 1.5,
-      "link": "https://groceries.morrisons.com/products/peroni-nastro-azzurro-cans-4x440ml/113383861"
     },
     {
       "store": "Morrisons",
