@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T15:29:21.067149+00:00",
-  "total": 1647,
+  "updated": "2026-12-07T18:57:17.443306+00:00",
+  "total": 1646,
   "deals": [
     {
       "store": "Asda",
@@ -275,6 +275,15 @@
     {
       "store": "Morrisons",
       "category": "spirits",
+      "title": "Tamnavulin Malt Whisky    ",
+      "price": "£35.00",
+      "promotion": "Now £22, Was £35",
+      "saving": 13.0,
+      "link": "https://groceries.morrisons.com/products/tamnavulin-malt-whisky/108434521"
+    },
+    {
+      "store": "Morrisons",
+      "category": "spirits",
       "title": "Tamnavulin Sherry Cask Single Malt Scotch Whisky ",
       "price": "£36.00",
       "promotion": "£23.00 - More Card Price",
@@ -399,15 +408,6 @@
       "link": "https://www.asda.com/groceries/product/x/x/7617844"
     },
     {
-      "store": "Morrisons",
-      "category": "spirits",
-      "title": "Tamnavulin Malt Whisky    ",
-      "price": "£35.00",
-      "promotion": "Now £23, Was £35",
-      "saving": 12.0,
-      "link": "https://groceries.morrisons.com/products/tamnavulin-malt-whisky/108434521"
-    },
-    {
       "store": "Asda",
       "category": "spirits",
       "title": "Tamnavulin Speyside Single Malt Scotch Whisky Double Cask",
@@ -482,6 +482,15 @@
     {
       "store": "Morrisons",
       "category": "spirits",
+      "title": "Penderyn Single Malt Legend Whisky 40%",
+      "price": "£35.50",
+      "promotion": "Now £24.50, Was £35.50",
+      "saving": 11.0,
+      "link": "https://groceries.morrisons.com/products/penderyn-single-malt-legend-whisky-40/113447511"
+    },
+    {
+      "store": "Morrisons",
+      "category": "spirits",
       "title": "Warner's London Dry Gin 70cl",
       "price": "£31.00",
       "promotion": "£20.00 - More Card Price",
@@ -505,15 +514,6 @@
       "promotion": "Now £35.00, Was £45.97",
       "saving": 10.97,
       "link": "https://www.asda.com/groceries/product/x/x/5005338"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Guinness NitroSurge Device - Use with NitroSurge Cans",
-      "price": "£30.00",
-      "promotion": "£19.42 - More Card Price",
-      "saving": 10.58,
-      "link": "https://groceries.morrisons.com/products/guinness-nitrosurge-device-use-with-nitrosurge-cans/113395627"
     },
     {
       "store": "Morrisons",
@@ -994,15 +994,6 @@
     },
     {
       "store": "Morrisons",
-      "category": "beer",
-      "title": "Stella Artois Belgium Premium Lager Beer 18 x 330ml",
-      "price": "£18.00",
-      "promotion": "£9.97 - More Card Price",
-      "saving": 8.03,
-      "link": "https://groceries.morrisons.com/products/stella-artois-belgium-premium-lager-beer-18-x-330ml/115249412"
-    },
-    {
-      "store": "Morrisons",
       "category": "spirits",
       "title": "1800 Coconut Tequila 35% Abv   70cl",
       "price": "£38.00",
@@ -1274,11 +1265,11 @@
     {
       "store": "Morrisons",
       "category": "spirits",
-      "title": "Penderyn Single Malt Legend Whisky 40%",
-      "price": "£35.50",
-      "promotion": "Save 20% - More Card Price",
-      "saving": 7.1,
-      "link": "https://groceries.morrisons.com/products/penderyn-single-malt-legend-whisky-40/113447511"
+      "title": "Brecon Botanicals Gin   70cl",
+      "price": "£27.75",
+      "promotion": "£20.50 - More Card Price",
+      "saving": 7.25,
+      "link": "https://groceries.morrisons.com/products/brecon-botanicals-gin-70cl/106861765"
     },
     {
       "store": "Morrisons",
@@ -1831,6 +1822,15 @@
     },
     {
       "store": "Morrisons",
+      "category": "spirits",
+      "title": "J.J. Gin London Dry Gin 1L",
+      "price": "£24.40",
+      "promotion": "£18.50 - More Card Price",
+      "saving": 5.9,
+      "link": "https://groceries.morrisons.com/products/j-j-gin-london-dry-gin-1l/113168694"
+    },
+    {
+      "store": "Morrisons",
       "category": "other",
       "title": "Comte De Saint Emmanuel",
       "price": "£12.50",
@@ -1981,6 +1981,15 @@
       "promotion": "Now £21.50, Was £27",
       "saving": 5.5,
       "link": "https://groceries.morrisons.com/products/gordon-s-premium-pink-spirit-drink/114205338"
+    },
+    {
+      "store": "Morrisons",
+      "category": "spirits",
+      "title": "Havana Club Especial Cuban Rum 70cl",
+      "price": "£24.00",
+      "promotion": "Now £18.50, Was £24",
+      "saving": 5.5,
+      "link": "https://groceries.morrisons.com/products/havana-club-especial-cuban-rum-70cl/114754927"
     },
     {
       "store": "Morrisons",
@@ -2191,24 +2200,6 @@
     },
     {
       "store": "Morrisons",
-      "category": "beer",
-      "title": "Budweiser Lager Beer Bottles  20 x 300ml",
-      "price": "£17.00",
-      "promotion": "Now £12, Was £17",
-      "saving": 5.0,
-      "link": "https://groceries.morrisons.com/products/budweiser-lager-beer-bottles-20-x-300ml/109710161"
-    },
-    {
-      "store": "Asda",
-      "category": "spirits",
-      "title": "Disaronno Originale Amaretto Liqueur 1L",
-      "price": "£18.00",
-      "promotion": "Now £18.00, Was £23.00",
-      "saving": 5.0,
-      "link": "https://www.asda.com/groceries/product/x/x/4781222"
-    },
-    {
-      "store": "Morrisons",
       "category": "other",
       "title": "Estrella Galicia 10 X 440Ml",
       "price": "£15.00",
@@ -2251,6 +2242,15 @@
       "promotion": "Now £10, Was £15",
       "saving": 5.0,
       "link": "https://groceries.morrisons.com/products/guinness-draught-cans/101576199"
+    },
+    {
+      "store": "Morrisons",
+      "category": "other",
+      "title": "Guinness NitroSurge Device - Use with NitroSurge Cans",
+      "price": "£30.00",
+      "promotion": "Now £25, Was £30",
+      "saving": 5.0,
+      "link": "https://groceries.morrisons.com/products/guinness-nitrosurge-device-use-with-nitrosurge-cans/113395627"
     },
     {
       "store": "Asda",
@@ -2794,24 +2794,6 @@
     },
     {
       "store": "Asda",
-      "category": "beer",
-      "title": "Coors Lager Beer Can 18 x 440ml",
-      "price": "£10.00",
-      "promotion": "Now £10.00, Was £14.00",
-      "saving": 4.0,
-      "link": "https://www.asda.com/groceries/product/x/x/9354717"
-    },
-    {
-      "store": "Asda",
-      "category": "beer",
-      "title": "Cruzcampo Sevilla Lager Beer 4.4% ABV Cans 18x440ml",
-      "price": "£10.00",
-      "promotion": "Now £10.00, Was £14.00",
-      "saving": 4.0,
-      "link": "https://www.asda.com/groceries/product/x/x/9221259"
-    },
-    {
-      "store": "Asda",
       "category": "other",
       "title": "Exceptional by ASDA Amarone 75cl",
       "price": "£17.00",
@@ -3205,6 +3187,15 @@
       "promotion": "£16.00 - More Card Price",
       "saving": 3.5,
       "link": "https://groceries.morrisons.com/products/gordon-s-london-dry-gin-70cl/101564112"
+    },
+    {
+      "store": "Morrisons",
+      "category": "beer",
+      "title": "Heineken Original Premium Lager Beer 5% ABV Cans 15x440ml",
+      "price": "£16.50",
+      "promotion": "Now £13, Was £16.50",
+      "saving": 3.5,
+      "link": "https://groceries.morrisons.com/products/heineken-original-premium-lager-beer-5-abv-cans-15x440ml/109823086"
     },
     {
       "store": "Asda",
@@ -3702,6 +3693,15 @@
       "link": "https://groceries.morrisons.com/products/morrisons-the-best-gavi-75cl/105266286"
     },
     {
+      "store": "Morrisons",
+      "category": "spirits",
+      "title": "Baileys Original Irish Cream Liqueur 1L",
+      "price": "£13.00",
+      "promotion": "Now £9.97, Was £13",
+      "saving": 3.03,
+      "link": "https://groceries.morrisons.com/products/baileys-original-irish-cream-liqueur-1l/101525367"
+    },
+    {
       "store": "Asda",
       "category": "beer",
       "title": "Northern Monk Outcast Nova Gigantic Double Hazy IPA 440ml",
@@ -3862,15 +3862,6 @@
       "promotion": "Now £12.50, Was £15.50",
       "saving": 3.0,
       "link": "https://groceries.morrisons.com/products/croft-original-sherry-fine-pale-cream/101575022"
-    },
-    {
-      "store": "Asda",
-      "category": "beer",
-      "title": "Cruzcampo Sevilla Lager Beer 4.4% ABV Bottle 12x330ml",
-      "price": "£11.00",
-      "promotion": "Now £11.00, Was £14.00",
-      "saving": 3.0,
-      "link": "https://www.asda.com/groceries/product/x/x/9035428"
     },
     {
       "store": "Asda",
@@ -4215,6 +4206,15 @@
       "link": "https://groceries.morrisons.com/products/sol-lager-15x330ml/115868213"
     },
     {
+      "store": "Morrisons",
+      "category": "beer",
+      "title": "Stella Artois Belgium Premium Lager Beer 18 x 330ml",
+      "price": "£18.00",
+      "promotion": "Now £15, Was £18",
+      "saving": 3.0,
+      "link": "https://groceries.morrisons.com/products/stella-artois-belgium-premium-lager-beer-18-x-330ml/115249412"
+    },
+    {
       "store": "Asda",
       "category": "beer",
       "title": "Stella Artois Premium Lager Beer Cans 12x440ml",
@@ -4384,15 +4384,6 @@
       "promotion": "ANY 4 FOR 3",
       "saving": 2.83,
       "link": "https://www.asda.com/groceries/product/x/x/9370723"
-    },
-    {
-      "store": "Asda",
-      "category": "beer",
-      "title": "Doom Bar Amber Ale Can 10 x 440ml",
-      "price": "£10.00",
-      "promotion": "Now £10.00, Was £12.82",
-      "saving": 2.82,
-      "link": "https://www.asda.com/groceries/product/x/x/7140132"
     },
     {
       "store": "Asda",
@@ -5131,15 +5122,6 @@
       "promotion": "Now £17.50, Was £20.00",
       "saving": 2.5,
       "link": "https://www.asda.com/groceries/product/x/x/5949938"
-    },
-    {
-      "store": "Asda",
-      "category": "spirits",
-      "title": "Tanqueray London Dry Gin Award-Winning Premium Gin 41.3% vol 1L",
-      "price": "£18.00",
-      "promotion": "Now £18.00, Was £20.50",
-      "saving": 2.5,
-      "link": "https://www.asda.com/groceries/product/x/x/7745110"
     },
     {
       "store": "Morrisons",
@@ -7591,6 +7573,15 @@
     },
     {
       "store": "Asda",
+      "category": "beer",
+      "title": "Cruzcampo Sevilla Lager Beer 4.4% ABV Bottle 12x330ml",
+      "price": "£9.50",
+      "promotion": "Now £9.50, Was £11.00",
+      "saving": 1.5,
+      "link": "https://www.asda.com/groceries/product/x/x/9035428"
+    },
+    {
+      "store": "Asda",
       "category": "other",
       "title": "De Bortoli Botrytis Semillon 375ml",
       "price": "£6.50",
@@ -7736,38 +7727,11 @@
     {
       "store": "Morrisons",
       "category": "other",
-      "title": "Morrison The Best Blood Orange Bucks Fizz 75cl",
-      "price": "£6.00",
-      "promotion": "£4.50 - More Card Price",
-      "saving": 1.5,
-      "link": "https://groceries.morrisons.com/products/morrison-the-best-blood-orange-bucks-fizz-75cl/115380200"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
       "title": "Morrisons Hugo Spritz 75cl",
       "price": "£6.00",
       "promotion": "Buy 2 for £9",
       "saving": 1.5,
       "link": "https://groceries.morrisons.com/products/morrisons-hugo-spritz-75cl/115931841"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Morrisons The Best Spiced Apple Bucks Fizz 75cl",
-      "price": "£6.00",
-      "promotion": "£4.50 - More Card Price",
-      "saving": 1.5,
-      "link": "https://groceries.morrisons.com/products/morrisons-the-best-spiced-apple-bucks-fizz-75cl/116288309"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Morrisons The Best Zesty Lemon Bucks Fizz 75cl",
-      "price": "£6.00",
-      "promotion": "£4.50 - More Card Price",
-      "saving": 1.5,
-      "link": "https://groceries.morrisons.com/products/morrisons-the-best-zesty-lemon-bucks-fizz-75cl/116288350"
     },
     {
       "store": "Morrisons",
@@ -13144,6 +13108,24 @@
     },
     {
       "store": "Asda",
+      "category": "beer",
+      "title": "Coors Lager Beer Can 18 x 440ml",
+      "price": "£9.50",
+      "promotion": "Now £9.50, Was £10.00",
+      "saving": 0.5,
+      "link": "https://www.asda.com/groceries/product/x/x/9354717"
+    },
+    {
+      "store": "Asda",
+      "category": "beer",
+      "title": "Doom Bar Amber Ale Can 10 x 440ml",
+      "price": "£9.50",
+      "promotion": "Now £9.50, Was £10.00",
+      "saving": 0.5,
+      "link": "https://www.asda.com/groceries/product/x/x/7140132"
+    },
+    {
+      "store": "Asda",
       "category": "other",
       "title": "Duvel 666 Belgian Blond 330ml",
       "price": "£2.25",
@@ -13186,6 +13168,15 @@
       "promotion": "Buy 4 for £6",
       "saving": 0.5,
       "link": "https://groceries.morrisons.com/products/funkin-nitro-cocktails-no-alcohol-passion-fruit-martini-can/113326613"
+    },
+    {
+      "store": "Asda",
+      "category": "beer",
+      "title": "Guinness Draught Stout Beer 4.1% vol 8x440ml Cans",
+      "price": "£9.50",
+      "promotion": "Now £9.50, Was £10.00",
+      "saving": 0.5,
+      "link": "https://www.asda.com/groceries/product/x/x/7122002"
     },
     {
       "store": "Morrisons",
