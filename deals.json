@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T18:57:17.443306+00:00",
-  "total": 1646,
+  "updated": "2026-12-08T17:59:33.694282+00:00",
+  "total": 1650,
   "deals": [
     {
       "store": "Asda",
@@ -662,15 +662,6 @@
     {
       "store": "Asda",
       "category": "spirits",
-      "title": "The Glenlivet Founder's Reserve Single Malt Scotch Whisky 40% ABV 70cl",
-      "price": "£26.00",
-      "promotion": "Now £26.00, Was £36.00",
-      "saving": 10.0,
-      "link": "https://www.asda.com/groceries/product/x/x/5023375"
-    },
-    {
-      "store": "Asda",
-      "category": "spirits",
       "title": "The Kraken Black Spiced Rum 1.75L",
       "price": "£45.00",
       "promotion": "Now £45.00, Was £55.00",
@@ -766,6 +757,15 @@
       "promotion": "Now £28.00, Was £37.75",
       "saving": 9.75,
       "link": "https://www.asda.com/groceries/product/x/x/2681441"
+    },
+    {
+      "store": "Morrisons",
+      "category": "beer",
+      "title": "Stella Artois Premium Lager Beer Cans  18 x 440ml",
+      "price": "£19.50",
+      "promotion": "£9.88 - More Card Price",
+      "saving": 9.62,
+      "link": "https://groceries.morrisons.com/products/stella-artois-premium-lager-beer-cans-18-x-440ml/111545265"
     },
     {
       "store": "Asda",
@@ -1270,6 +1270,15 @@
       "promotion": "£20.50 - More Card Price",
       "saving": 7.25,
       "link": "https://groceries.morrisons.com/products/brecon-botanicals-gin-70cl/106861765"
+    },
+    {
+      "store": "Morrisons",
+      "category": "beer",
+      "title": "Budweiser Lager Beer Bottles  20 x 300ml",
+      "price": "£17.00",
+      "promotion": "£9.84 - More Card Price",
+      "saving": 7.16,
+      "link": "https://groceries.morrisons.com/products/budweiser-lager-beer-bottles-20-x-300ml/109710161"
     },
     {
       "store": "Morrisons",
@@ -2534,11 +2543,29 @@
     {
       "store": "Asda",
       "category": "beer",
+      "title": "Coors Lager Beer Can 18 x 440ml",
+      "price": "£9.50",
+      "promotion": "Now £9.50, Was £14.00",
+      "saving": 4.5,
+      "link": "https://www.asda.com/groceries/product/x/x/9354717"
+    },
+    {
+      "store": "Asda",
+      "category": "beer",
       "title": "Corona Extra Premium Lager Beer Cans 10x440ml",
       "price": "£14.50",
       "promotion": "Any 2 for £20",
       "saving": 4.5,
       "link": "https://www.asda.com/groceries/product/x/x/9294100"
+    },
+    {
+      "store": "Asda",
+      "category": "beer",
+      "title": "Cruzcampo Sevilla Lager Beer 4.4% ABV Bottle 12x330ml",
+      "price": "£9.50",
+      "promotion": "Now £9.50, Was £14.00",
+      "saving": 4.5,
+      "link": "https://www.asda.com/groceries/product/x/x/9035428"
     },
     {
       "store": "Morrisons",
@@ -3403,6 +3430,15 @@
       "promotion": "Buy 3 For £20 - More Card Price",
       "saving": 3.33,
       "link": "https://groceries.morrisons.com/products/rugirosa-blush-vino-rosato/115020247"
+    },
+    {
+      "store": "Asda",
+      "category": "beer",
+      "title": "Doom Bar Amber Ale Can 10 x 440ml",
+      "price": "£9.50",
+      "promotion": "Now £9.50, Was £12.82",
+      "saving": 3.32,
+      "link": "https://www.asda.com/groceries/product/x/x/7140132"
     },
     {
       "store": "Asda",
@@ -7570,15 +7606,6 @@
       "promotion": "Buy 2 for £18",
       "saving": 1.5,
       "link": "https://groceries.morrisons.com/products/corona-extra-premium-lager-beer-cans-10-x-330ml/111433141"
-    },
-    {
-      "store": "Asda",
-      "category": "beer",
-      "title": "Cruzcampo Sevilla Lager Beer 4.4% ABV Bottle 12x330ml",
-      "price": "£9.50",
-      "promotion": "Now £9.50, Was £11.00",
-      "saving": 1.5,
-      "link": "https://www.asda.com/groceries/product/x/x/9035428"
     },
     {
       "store": "Asda",
@@ -12801,6 +12828,15 @@
       "link": "https://www.asda.com/groceries/product/x/x/3943856"
     },
     {
+      "store": "Morrisons",
+      "category": "spirits",
+      "title": "Bell's Original Blended Scotch Whisky 1L",
+      "price": "£18.50",
+      "promotion": "Now £17.97, Was £18.50",
+      "saving": 0.53,
+      "link": "https://groceries.morrisons.com/products/bell-s-original-blended-scotch-whisky-1l/101537392"
+    },
+    {
       "store": "Asda",
       "category": "beer",
       "title": "Black Sheep Milk Stout 500ml",
@@ -12808,6 +12844,24 @@
       "promotion": "Any 4 for £7",
       "saving": 0.53,
       "link": "https://www.asda.com/groceries/product/x/x/7320201"
+    },
+    {
+      "store": "Morrisons",
+      "category": "spirits",
+      "title": "Captain Morgan Spiced Gold Rum Based Spirit Drink   1L",
+      "price": "£18.50",
+      "promotion": "Now £17.97, Was £18.50",
+      "saving": 0.53,
+      "link": "https://groceries.morrisons.com/products/captain-morgan-spiced-gold-rum-based-spirit-drink-1l/101584261"
+    },
+    {
+      "store": "Morrisons",
+      "category": "spirits",
+      "title": "Gordon's London Dry Gin   1L",
+      "price": "£18.50",
+      "promotion": "Now £17.97, Was £18.50",
+      "saving": 0.53,
+      "link": "https://groceries.morrisons.com/products/gordon-s-london-dry-gin-1l/101557705"
     },
     {
       "store": "Asda",
@@ -12835,6 +12889,15 @@
       "promotion": "Any 4 for £7",
       "saving": 0.53,
       "link": "https://www.asda.com/groceries/product/x/x/3351382"
+    },
+    {
+      "store": "Morrisons",
+      "category": "spirits",
+      "title": "Smirnoff No. 21 Vodka Red Label 1L",
+      "price": "£18.50",
+      "promotion": "Now £17.97, Was £18.50",
+      "saving": 0.53,
+      "link": "https://groceries.morrisons.com/products/smirnoff-no-21-vodka-red-label-1l/101557043"
     },
     {
       "store": "Morrisons",
@@ -13105,24 +13168,6 @@
       "promotion": "Now £9.00, Was £9.50",
       "saving": 0.5,
       "link": "https://www.asda.com/groceries/product/x/x/9352751"
-    },
-    {
-      "store": "Asda",
-      "category": "beer",
-      "title": "Coors Lager Beer Can 18 x 440ml",
-      "price": "£9.50",
-      "promotion": "Now £9.50, Was £10.00",
-      "saving": 0.5,
-      "link": "https://www.asda.com/groceries/product/x/x/9354717"
-    },
-    {
-      "store": "Asda",
-      "category": "beer",
-      "title": "Doom Bar Amber Ale Can 10 x 440ml",
-      "price": "£9.50",
-      "promotion": "Now £9.50, Was £10.00",
-      "saving": 0.5,
-      "link": "https://www.asda.com/groceries/product/x/x/7140132"
     },
     {
       "store": "Asda",
@@ -14500,15 +14545,6 @@
       "promotion": "Now £2.75, Was £2.98",
       "saving": 0.23,
       "link": "https://www.asda.com/groceries/product/x/x/7156278"
-    },
-    {
-      "store": "Asda",
-      "category": "beer",
-      "title": "Bass Pale Ale 500ml",
-      "price": "£1.97",
-      "promotion": "Any 4 for £7",
-      "saving": 0.22,
-      "link": "https://www.asda.com/groceries/product/x/x/9263712"
     },
     {
       "store": "Asda",
