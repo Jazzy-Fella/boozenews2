@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T16:58:41.315168+00:00",
-  "total": 1695,
+  "updated": "2026-12-17T12:44:50.511551+00:00",
+  "total": 1693,
   "deals": [
     {
       "store": "Asda",
@@ -319,15 +319,6 @@
     },
     {
       "store": "Morrisons",
-      "category": "spirits",
-      "title": "Brockmans Premium Gin (Abv 40%)   70cl",
-      "price": "£36.50",
-      "promotion": "Now £24, Was £36.50",
-      "saving": 12.5,
-      "link": "https://groceries.morrisons.com/products/brockmans-premium-gin-abv-40-70cl/109934739"
-    },
-    {
-      "store": "Morrisons",
       "category": "other",
       "title": "Bumbu Cream 70cl",
       "price": "£30.50",
@@ -604,6 +595,15 @@
       "promotion": "Buy 3, Save £10 on PerfectDraft Kegs",
       "saving": 10.0,
       "link": "https://groceries.morrisons.com/products/camden-hells-lager-beer-perfectdraft-6l/114101774"
+    },
+    {
+      "store": "Morrisons",
+      "category": "other",
+      "title": "Camden Pale Keg  6L",
+      "price": "£32.50",
+      "promotion": "Buy 3, Save £10 on PerfectDraft Kegs",
+      "saving": 10.0,
+      "link": "https://groceries.morrisons.com/products/camden-pale-keg-6l/114101811"
     },
     {
       "store": "Morrisons",
@@ -1291,15 +1291,6 @@
     },
     {
       "store": "Morrisons",
-      "category": "beer",
-      "title": "Madri Excepcional Lager Beer Bottles 12x330ml",
-      "price": "£17.50",
-      "promotion": "Buy 2 for £20",
-      "saving": 7.5,
-      "link": "https://groceries.morrisons.com/products/madri-excepcional-lager-beer-bottles-12x330ml/112386041"
-    },
-    {
-      "store": "Morrisons",
       "category": "other",
       "title": "Plymouth The Original Strength English Gin",
       "price": "£29.50",
@@ -1375,7 +1366,7 @@
       "category": "spirits",
       "title": "Baileys Terry's Chocolate Orange ",
       "price": "£17.00",
-      "promotion": "Now £10, was £17",
+      "promotion": "Now £10, Was £17 - Online Exclusive",
       "saving": 7.0,
       "link": "https://groceries.morrisons.com/products/baileys-terry-s-chocolate-orange/115319151"
     },
@@ -2228,11 +2219,11 @@
     {
       "store": "Morrisons",
       "category": "beer",
-      "title": "Guinness Draught Cans",
+      "title": "Guinness Draught Cans 10 x 440ml",
       "price": "£15.00",
       "promotion": "Now £10, Was £15",
       "saving": 5.0,
-      "link": "https://groceries.morrisons.com/products/guinness-draught-cans/101576199"
+      "link": "https://groceries.morrisons.com/products/guinness-draught-cans-10-x-440ml/101576199"
     },
     {
       "store": "Morrisons",
@@ -2318,11 +2309,11 @@
     {
       "store": "Morrisons",
       "category": "beer",
-      "title": "Relais Du Roi Principaute D'Orange Rouge ",
+      "title": "Relais Du Roi Principaute D'Orange Rouge 75cl",
       "price": "£13.00",
       "promotion": "£8.00 - More Card Price",
       "saving": 5.0,
-      "link": "https://groceries.morrisons.com/products/relais-du-roi-principaute-d-orange-rouge/114293235"
+      "link": "https://groceries.morrisons.com/products/relais-du-roi-principaute-d-orange-rouge-75cl/114293235"
     },
     {
       "store": "Morrisons",
@@ -2561,15 +2552,6 @@
     {
       "store": "Asda",
       "category": "beer",
-      "title": "Corona Extra Premium Lager Beer Bottles 18x330ml",
-      "price": "£15.00",
-      "promotion": "Now £15.00, Was £19.50",
-      "saving": 4.5,
-      "link": "https://www.asda.com/groceries/product/x/x/5117298"
-    },
-    {
-      "store": "Asda",
-      "category": "beer",
       "title": "Corona Extra Premium Lager Beer Cans 10x440ml",
       "price": "£14.50",
       "promotion": "Any 2 for £20",
@@ -2584,15 +2566,6 @@
       "promotion": "Now £9.50, Was £14.00",
       "saving": 4.5,
       "link": "https://www.asda.com/groceries/product/x/x/9035428"
-    },
-    {
-      "store": "Asda",
-      "category": "spirits",
-      "title": "Glen Moray Speyside Single Malt Scotch Whisky 70cl",
-      "price": "£20.00",
-      "promotion": "Now £20.00, Was £24.50",
-      "saving": 4.5,
-      "link": "https://www.asda.com/groceries/product/x/x/1762277"
     },
     {
       "store": "Morrisons",
@@ -2642,11 +2615,11 @@
     {
       "store": "Morrisons",
       "category": "spirits",
-      "title": "Warnink's Advocaat",
+      "title": "Warnink's Advocaat 70cl",
       "price": "£16.00",
       "promotion": "Now £11.50, Was £16",
       "saving": 4.5,
-      "link": "https://groceries.morrisons.com/products/warnink-s-advocaat/101557908"
+      "link": "https://groceries.morrisons.com/products/warnink-s-advocaat-70cl/101557908"
     },
     {
       "store": "Asda",
@@ -3180,15 +3153,6 @@
       "link": "https://groceries.morrisons.com/products/gordon-s-london-dry-gin-70cl/101564112"
     },
     {
-      "store": "Asda",
-      "category": "other",
-      "title": "Hazy Jane  15x330",
-      "price": "£14.50",
-      "promotion": "Now £14.50, Was £18.00",
-      "saving": 3.5,
-      "link": "https://www.asda.com/groceries/product/x/x/9344098"
-    },
-    {
       "store": "Morrisons",
       "category": "beer",
       "title": "Heineken Original Premium Lager Beer 5% ABV Cans 15x440ml",
@@ -3268,6 +3232,15 @@
       "promotion": "Buy 2 for £18",
       "saving": 3.5,
       "link": "https://groceries.morrisons.com/products/stella-artois-premium-lager-beer-cans-10-x-440ml/111545185"
+    },
+    {
+      "store": "Asda",
+      "category": "beer",
+      "title": "Stella Artois Premium Lager Beer Cans 18x440ml",
+      "price": "£10.00",
+      "promotion": "Now £10.00, Was £13.50",
+      "saving": 3.5,
+      "link": "https://www.asda.com/groceries/product/x/x/6879962"
     },
     {
       "store": "Morrisons",
@@ -3763,15 +3736,6 @@
       "promotion": "Buy 6 Save 25% - More Card Price",
       "saving": 3.06,
       "link": "https://groceries.morrisons.com/products/roodeberg-red/113153071"
-    },
-    {
-      "store": "Morrisons",
-      "category": "spirits",
-      "title": "Baileys Original Irish Cream Liqueur 1L",
-      "price": "£13.00",
-      "promotion": "Now £9.97, Was £13",
-      "saving": 3.03,
-      "link": "https://groceries.morrisons.com/products/baileys-original-irish-cream-liqueur-1l/101525367"
     },
     {
       "store": "Asda",
@@ -6844,6 +6808,15 @@
     },
     {
       "store": "Morrisons",
+      "category": "beer",
+      "title": "Madri Excepcional Lager Beer Bottles 12x330ml",
+      "price": "£12.00",
+      "promotion": "Buy 2 for £20",
+      "saving": 2.0,
+      "link": "https://groceries.morrisons.com/products/madri-excepcional-lager-beer-bottles-12x330ml/112386041"
+    },
+    {
+      "store": "Morrisons",
       "category": "other",
       "title": "Morrisons Limited Edition Mai Tai Cocktail 75cl",
       "price": "£6.00",
@@ -7214,11 +7187,11 @@
     {
       "store": "Morrisons",
       "category": "other",
-      "title": "Schweppes Slimline Tonic Water ",
+      "title": "Schweppes Slimline Tonic Water 12 x 150ml",
       "price": "£6.35",
       "promotion": "Now £4.50, Was £6.35",
       "saving": 1.85,
-      "link": "https://groceries.morrisons.com/products/schweppes-slimline-tonic-water/100157865"
+      "link": "https://groceries.morrisons.com/products/schweppes-slimline-tonic-water-12-x-150ml/100157865"
     },
     {
       "store": "Asda",
@@ -11111,11 +11084,11 @@
     {
       "store": "Morrisons",
       "category": "other",
-      "title": "Schweppes Slimline Tonic Water ",
+      "title": "Schweppes Slimline Tonic Water 1L",
       "price": "£1.90",
       "promotion": "Now £1, Was £1.90",
       "saving": 0.9,
-      "link": "https://groceries.morrisons.com/products/schweppes-slimline-tonic-water/100159422"
+      "link": "https://groceries.morrisons.com/products/schweppes-slimline-tonic-water-1l/100159422"
     },
     {
       "store": "Morrisons",
@@ -11885,11 +11858,11 @@
     {
       "store": "Morrisons",
       "category": "other",
-      "title": "Morrisons Bucks Fizz",
+      "title": "Morrisons Bucks Fizz 75cl",
       "price": "£3.00",
       "promotion": "Now £2.25, Was £3",
       "saving": 0.75,
-      "link": "https://groceries.morrisons.com/products/morrisons-bucks-fizz/112091947"
+      "link": "https://groceries.morrisons.com/products/morrisons-bucks-fizz-75cl/112091947"
     },
     {
       "store": "Morrisons",
@@ -12763,6 +12736,15 @@
       "promotion": "Buy 4 for £7.50",
       "saving": 0.62,
       "link": "https://groceries.morrisons.com/products/bass-500ml/115981312"
+    },
+    {
+      "store": "Morrisons",
+      "category": "other",
+      "title": "Bowland Brewery Hen Harrier  500ml",
+      "price": "£2.50",
+      "promotion": "Buy 4 for £7.50",
+      "saving": 0.62,
+      "link": "https://groceries.morrisons.com/products/bowland-brewery-hen-harrier-500ml/110148524"
     },
     {
       "store": "Asda",
