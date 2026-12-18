@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T12:44:50.511551+00:00",
-  "total": 1693,
+  "updated": "2026-12-18T12:22:34.641298+00:00",
+  "total": 1610,
   "deals": [
     {
       "store": "Asda",
@@ -1291,6 +1291,15 @@
     },
     {
       "store": "Morrisons",
+      "category": "beer",
+      "title": "Madri Excepcional Lager Beer Bottles 12x330ml",
+      "price": "£17.50",
+      "promotion": "Buy 2 for £20",
+      "saving": 7.5,
+      "link": "https://groceries.morrisons.com/products/madri-excepcional-lager-beer-bottles-12x330ml/112386041"
+    },
+    {
+      "store": "Morrisons",
       "category": "other",
       "title": "Plymouth The Original Strength English Gin",
       "price": "£29.50",
@@ -2170,6 +2179,15 @@
       "promotion": "£29.00 - More Card Price",
       "saving": 5.0,
       "link": "https://groceries.morrisons.com/products/au-vodka-blue-raspberry-flavour/111914500"
+    },
+    {
+      "store": "Asda",
+      "category": "other",
+      "title": "Châteauneuf-du-Pape Cuvée Spéciale 750ml",
+      "price": "£20.00",
+      "promotion": "Buy 6 Save 25%",
+      "saving": 5.0,
+      "link": "https://www.asda.com/groceries/product/x/x/9443552"
     },
     {
       "store": "Asda",
@@ -5035,15 +5053,6 @@
     },
     {
       "store": "Morrisons",
-      "category": "other",
-      "title": "Inzuzo Chenin Blanc ",
-      "price": "£10.00",
-      "promotion": "Buy 6 Save 25% - More Card Price",
-      "saving": 2.5,
-      "link": "https://groceries.morrisons.com/products/inzuzo-chenin-blanc/115498187"
-    },
-    {
-      "store": "Morrisons",
       "category": "spirits",
       "title": "Jameson Whiskey 35cl",
       "price": "£13.50",
@@ -5239,15 +5248,6 @@
       "promotion": "Buy 2 for £18",
       "saving": 2.5,
       "link": "https://groceries.morrisons.com/products/old-session-hen-10x440ml/114233603"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Quilmes Classica Lager 6 x 340ml",
-      "price": "£10.50",
-      "promotion": "Now £8, Was £10.50",
-      "saving": 2.5,
-      "link": "https://groceries.morrisons.com/products/quilmes-classica-lager-6-x-340ml/116135425"
     },
     {
       "store": "Morrisons",
@@ -6583,6 +6583,15 @@
     },
     {
       "store": "Morrisons",
+      "category": "other",
+      "title": "Carling Black Label 4 x 568ml",
+      "price": "£5.50",
+      "promotion": "Now £3.50, Was £5.50",
+      "saving": 2.0,
+      "link": "https://groceries.morrisons.com/products/carling-black-label-4-x-568ml/116014148"
+    },
+    {
+      "store": "Morrisons",
       "category": "spirits",
       "title": "Chambord Black Raspberry Liqueur ",
       "price": "£8.50",
@@ -6805,15 +6814,6 @@
       "promotion": "Now £10, Was £12",
       "saving": 2.0,
       "link": "https://groceries.morrisons.com/products/limited-edition-morrisons-the-best-spicy-mango-margarita-70cl/116049316"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Madri Excepcional Lager Beer Bottles 12x330ml",
-      "price": "£12.00",
-      "promotion": "Buy 2 for £20",
-      "saving": 2.0,
-      "link": "https://groceries.morrisons.com/products/madri-excepcional-lager-beer-bottles-12x330ml/112386041"
     },
     {
       "store": "Morrisons",
@@ -7687,15 +7687,6 @@
       "promotion": "ANY 4 FOR 3",
       "saving": 1.62,
       "link": "https://www.asda.com/groceries/product/x/x/6944608"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Birra Moretti Sale Di Mare ",
-      "price": "£3.60",
-      "promotion": "Buy 4 for £8",
-      "saving": 1.6,
-      "link": "https://groceries.morrisons.com/products/birra-moretti-sale-di-mare/113805526"
     },
     {
       "store": "Morrisons",
@@ -8976,33 +8967,6 @@
       "link": "https://groceries.morrisons.com/products/morrisons-the-best-aged-tawny-port/107667657"
     },
     {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Peroni Nastro Azzurro Arancia 4 x 330ml",
-      "price": "£5.25",
-      "promotion": "Now £4, Was £5.25",
-      "saving": 1.25,
-      "link": "https://groceries.morrisons.com/products/peroni-nastro-azzurro-arancia-4-x-330ml/116107619"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Peroni Nastro Azzurro Limone 4 x 330ml",
-      "price": "£5.25",
-      "promotion": "Now £4, Was £5.25",
-      "saving": 1.25,
-      "link": "https://groceries.morrisons.com/products/peroni-nastro-azzurro-limone-4-x-330ml/116108048"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Singha 630ml",
-      "price": "£3.25",
-      "promotion": "Buy 4 for £8",
-      "saving": 1.25,
-      "link": "https://groceries.morrisons.com/products/singha-630ml/114838776"
-    },
-    {
       "store": "Asda",
       "category": "spirits",
       "title": "Smirnoff Miami Peach Vodka 35% vol 35cl",
@@ -9283,15 +9247,6 @@
     },
     {
       "store": "Morrisons",
-      "category": "other",
-      "title": "Aspall Suffolk Premier Cru Cyder Bottle ",
-      "price": "£3.20",
-      "promotion": "Buy 4 for £8",
-      "saving": 1.2,
-      "link": "https://groceries.morrisons.com/products/aspall-suffolk-premier-cru-cyder-bottle/110486785"
-    },
-    {
-      "store": "Morrisons",
       "category": "beer",
       "title": "BrewDog Elvis Juice Grapefruit Infused IPA 4x330ml",
       "price": "£6.45",
@@ -9307,15 +9262,6 @@
       "promotion": "Buy 5 for £7",
       "saving": 1.2,
       "link": "https://groceries.morrisons.com/products/jameson-ginger-lime-can/115455671"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Peroni Nastro Azzurro Bottled Beer Lager Large",
-      "price": "£3.20",
-      "promotion": "Buy 4 for £8",
-      "saving": 1.2,
-      "link": "https://groceries.morrisons.com/products/peroni-nastro-azzurro-bottled-beer-lager-large/112622841"
     },
     {
       "store": "Morrisons",
@@ -9370,15 +9316,6 @@
       "promotion": "Any 4 for £7",
       "saving": 1.15,
       "link": "https://www.asda.com/groceries/product/x/x/6402290"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Birra Moretti Lager Beer Bottle",
-      "price": "£3.15",
-      "promotion": "Buy 4 for £8",
-      "saving": 1.15,
-      "link": "https://groceries.morrisons.com/products/birra-moretti-lager-beer-bottle/101567241"
     },
     {
       "store": "Asda",
@@ -9499,15 +9436,6 @@
     },
     {
       "store": "Morrisons",
-      "category": "beer",
-      "title": "Asahi Super Dry Lager Beer Bottle",
-      "price": "£3.10",
-      "promotion": "Buy 4 for £8",
-      "saving": 1.1,
-      "link": "https://groceries.morrisons.com/products/asahi-super-dry-lager-beer-bottle/113168053"
-    },
-    {
-      "store": "Morrisons",
       "category": "other",
       "title": "Bacardi Breezer Crisp Watermelon ",
       "price": "£2.50",
@@ -9580,15 +9508,6 @@
     },
     {
       "store": "Morrisons",
-      "category": "beer",
-      "title": "Modelo Lager 620ML",
-      "price": "£3.10",
-      "promotion": "Buy 4 for £8",
-      "saving": 1.1,
-      "link": "https://groceries.morrisons.com/products/modelo-lager-620ml/115988400"
-    },
-    {
-      "store": "Morrisons",
       "category": "other",
       "title": "Smirnoff Ice 250ml",
       "price": "£2.50",
@@ -9613,15 +9532,6 @@
       "promotion": "Buy 2 for £10.50",
       "saving": 1.1,
       "link": "https://groceries.morrisons.com/products/st-austell-brewery-tribute-cornish-pale-ale-4x500ml/110842663"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Victoria Malaga Lager 4.4% Abv  660ml",
-      "price": "£3.10",
-      "promotion": "Buy 4 for £8",
-      "saving": 1.1,
-      "link": "https://groceries.morrisons.com/products/victoria-malaga-lager-4-4-abv-660ml/116074511"
     },
     {
       "store": "Morrisons",
@@ -9732,15 +9642,6 @@
       "link": "https://www.asda.com/groceries/product/x/x/9031576"
     },
     {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Kronenbourg 1664 Blanc 600ml",
-      "price": "£3.05",
-      "promotion": "Buy 4 for £8",
-      "saving": 1.05,
-      "link": "https://groceries.morrisons.com/products/kronenbourg-1664-blanc-600ml/115030621"
-    },
-    {
       "store": "Asda",
       "category": "spirits",
       "title": "The Famous Grouse Blended Scotch Whisky 1L",
@@ -9796,15 +9697,6 @@
     },
     {
       "store": "Morrisons",
-      "category": "beer",
-      "title": "Angioletti Riserva Italian Cider",
-      "price": "£3.00",
-      "promotion": "Buy 4 for £8",
-      "saving": 1.0,
-      "link": "https://groceries.morrisons.com/products/angioletti-riserva-italian-cider/113267115"
-    },
-    {
-      "store": "Morrisons",
       "category": "spirits",
       "title": "Archers Schnapps with Lemonade",
       "price": "£2.40",
@@ -9820,15 +9712,6 @@
       "promotion": "Any 4 for £7",
       "saving": 1.0,
       "link": "https://www.asda.com/groceries/product/x/x/1657199"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Aspall Draught Cyder Bottle ",
-      "price": "£3.00",
-      "promotion": "Buy 4 for £8",
-      "saving": 1.0,
-      "link": "https://groceries.morrisons.com/products/aspall-draught-cyder-bottle/101553149"
     },
     {
       "store": "Asda",
@@ -10004,15 +9887,6 @@
     {
       "store": "Morrisons",
       "category": "beer",
-      "title": "Cobra Premium Lager Bottle 620ml",
-      "price": "£3.00",
-      "promotion": "Buy 4 for £8",
-      "saving": 1.0,
-      "link": "https://groceries.morrisons.com/products/cobra-premium-lager-bottle-620ml/110474813"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
       "title": "Collider Lager 4 x 330ml",
       "price": "£6.00",
       "promotion": "Buy 2 for £10",
@@ -10027,24 +9901,6 @@
       "promotion": "Buy 2 for £10",
       "saving": 1.0,
       "link": "https://groceries.morrisons.com/products/collider-session-ipa-4-x-330ml/116109278"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Estrella Damm Premium Lager Beer",
-      "price": "£3.00",
-      "promotion": "Buy 4 for £8",
-      "saving": 1.0,
-      "link": "https://groceries.morrisons.com/products/estrella-damm-premium-lager-beer/106786734"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Estrella Galicia Lager 620ml",
-      "price": "£3.00",
-      "promotion": "Buy 4 for £8",
-      "saving": 1.0,
-      "link": "https://groceries.morrisons.com/products/estrella-galicia-lager-620ml/115934276"
     },
     {
       "store": "Morrisons",
@@ -10209,24 +10065,6 @@
       "link": "https://groceries.morrisons.com/products/hawkstone-zero-lager-4-x-330ml/115981726"
     },
     {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Heineken Original Premium Lager Beer 5% ABV Large Bottle 650ml",
-      "price": "£3.00",
-      "promotion": "Buy 4 for £8",
-      "saving": 1.0,
-      "link": "https://groceries.morrisons.com/products/heineken-original-premium-lager-beer-5-abv-large-bottle-650ml/101576931"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Inch's Reserve Cider   500ml",
-      "price": "£3.00",
-      "promotion": "Buy 4 for £8",
-      "saving": 1.0,
-      "link": "https://groceries.morrisons.com/products/inch-s-reserve-cider-500ml/115957574"
-    },
-    {
       "store": "Asda",
       "category": "beer",
       "title": "Inch's Reserve Premium Apple Cider Bottle 7.4% Alc 500ml",
@@ -10324,15 +10162,6 @@
       "promotion": "Any 2 for £10",
       "saving": 1.0,
       "link": "https://www.asda.com/groceries/product/x/x/7631501"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Lilley's Bee Sting Lightly Sparkled Perry Bottle ",
-      "price": "£3.00",
-      "promotion": "Buy 4 for £8",
-      "saving": 1.0,
-      "link": "https://groceries.morrisons.com/products/lilley-s-bee-sting-lightly-sparkled-perry-bottle/112601548"
     },
     {
       "store": "Asda",
@@ -10486,15 +10315,6 @@
       "promotion": "Buy 5 for £7",
       "saving": 1.0,
       "link": "https://groceries.morrisons.com/products/smirnoff-raspberry-crush-lemonade-cocktail-can-250ml/112613995"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Staropramen Premium Czech Lager",
-      "price": "£3.00",
-      "promotion": "Buy 4 for £8",
-      "saving": 1.0,
-      "link": "https://groceries.morrisons.com/products/staropramen-premium-czech-lager/105096512"
     },
     {
       "store": "Morrisons",
@@ -10777,15 +10597,6 @@
     },
     {
       "store": "Morrisons",
-      "category": "beer",
-      "title": "Cruzcampo Sevilla Lager Beer Bottle 660ml",
-      "price": "£2.95",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.95,
-      "link": "https://groceries.morrisons.com/products/cruzcampo-sevilla-lager-beer-bottle-660ml/113551440"
-    },
-    {
-      "store": "Morrisons",
       "category": "spirits",
       "title": "Edinburgh Gin Rhubarb & Ginger Gin Liqueur Can 250ml",
       "price": "£2.35",
@@ -10801,24 +10612,6 @@
       "promotion": "Buy 5 for £7",
       "saving": 0.95,
       "link": "https://groceries.morrisons.com/products/jack-daniel-s-coca-cola-cherry-330ml/114961150"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Madri Excepcional Lager Beer Bottle 660ml",
-      "price": "£2.95",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.95,
-      "link": "https://groceries.morrisons.com/products/madri-excepcional-lager-beer-bottle-660ml/112386180"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Menabrea Premium Lager",
-      "price": "£2.95",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.95,
-      "link": "https://groceries.morrisons.com/products/menabrea-premium-lager/108919490"
     },
     {
       "store": "Morrisons",
@@ -11273,15 +11066,6 @@
     {
       "store": "Morrisons",
       "category": "other",
-      "title": "Corona Bottle 620ml",
-      "price": "£2.85",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/corona-bottle-620ml/111820124"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
       "title": "Fever-Tree Light Aromatic Tonic",
       "price": "£5.35",
       "promotion": "Now £4.50, Was £5.35",
@@ -11318,42 +11102,6 @@
     {
       "store": "Morrisons",
       "category": "beer",
-      "title": "Innis & Gunn Lager Beer (Abv 4.6%)",
-      "price": "£2.85",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/innis-gunn-lager-beer-abv-4-6/109784099"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Keo Beer Bottle 630ml",
-      "price": "£2.85",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/keo-beer-bottle-630ml/107340507"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Kingfisher Lager",
-      "price": "£2.85",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/kingfisher-lager/113151841"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Kopparberg Mixed Fruits Cider Bottle",
-      "price": "£2.85",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/kopparberg-mixed-fruits-cider-bottle/101557879"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
       "title": "Kopparberg Mixed Fruits Cider Cans 4x330ml",
       "price": "£5.85",
       "promotion": "Now £5, Was £5.85",
@@ -11372,38 +11120,11 @@
     {
       "store": "Morrisons",
       "category": "beer",
-      "title": "Kopparberg Strawberry & Lime Cider Bottle",
-      "price": "£2.85",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/kopparberg-strawberry-lime-cider-bottle/101535362"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
       "title": "Kopparberg With Strawberry & Lime Cider Cans 4x330ml",
       "price": "£5.85",
       "promotion": "Now £5, Was £5.85",
       "saving": 0.85,
       "link": "https://groceries.morrisons.com/products/kopparberg-with-strawberry-lime-cider-cans-4x330ml/108930701"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Lilley's Mango Cider Lightly Sparkled",
-      "price": "£2.85",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/lilley-s-mango-cider-lightly-sparkled/113450673"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Lilley's Raspberry Lemonade Cider Lightly Sparkled ",
-      "price": "£2.85",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/lilley-s-raspberry-lemonade-cider-lightly-sparkled/113758310"
     },
     {
       "store": "Asda",
@@ -11413,96 +11134,6 @@
       "promotion": "Now £5.47, Was £6.32",
       "saving": 0.85,
       "link": "https://www.asda.com/groceries/product/x/x/7297943"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Rattler Mango Cider ",
-      "price": "£2.85",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/rattler-mango-cider/113607781"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Rattler Peach Cider ",
-      "price": "£2.85",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/rattler-peach-cider/113608418"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Rattler Pineapple Cider 3.4%",
-      "price": "£2.85",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/rattler-pineapple-cider-3-4/113607749"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Rattler Strawberry & Lime Cider ",
-      "price": "£2.85",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/rattler-strawberry-lime-cider/113608805"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "St Austell Korev Lager  660ml",
-      "price": "£2.85",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/st-austell-korev-lager-660ml/115981099"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Stella Artois Unfiltered",
-      "price": "£2.85",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/stella-artois-unfiltered/112818691"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Thatchers Gold Cider Bottle ",
-      "price": "£2.85",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/thatchers-gold-cider-bottle/102465239"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Thatchers Katy Cider Bottle ",
-      "price": "£2.85",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/thatchers-katy-cider-bottle/101575874"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Thatchers Vintage Cider",
-      "price": "£2.85",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/thatchers-vintage-cider/113302144"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Warsteiner Premium German Beer",
-      "price": "£2.85",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/warsteiner-premium-german-beer/101548251"
     },
     {
       "store": "Asda",
@@ -11613,51 +11244,6 @@
       "link": "https://groceries.morrisons.com/products/bardinet-vsop-brandy-35cl/115845847"
     },
     {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Cornish Gold Cyder",
-      "price": "£2.80",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.8,
-      "link": "https://groceries.morrisons.com/products/cornish-gold-cyder/107714003"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Inch's Medium Apple Cider Bottle",
-      "price": "£2.80",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.8,
-      "link": "https://groceries.morrisons.com/products/inch-s-medium-apple-cider-bottle/111740378"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Orchard Pig Truffler Dry Cider Bottle 500ml",
-      "price": "£2.80",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.8,
-      "link": "https://groceries.morrisons.com/products/orchard-pig-truffler-dry-cider-bottle-500ml/108064313"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Rattler Original Cornish Cyder",
-      "price": "£2.80",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.8,
-      "link": "https://groceries.morrisons.com/products/rattler-original-cornish-cyder/113353558"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Spaten Lager 500 ML",
-      "price": "£2.80",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.8,
-      "link": "https://groceries.morrisons.com/products/spaten-lager-500-ml/115026770"
-    },
-    {
       "store": "Asda",
       "category": "beer",
       "title": "St Austell Korev Lager 4x440ml",
@@ -11705,15 +11291,6 @@
     {
       "store": "Morrisons",
       "category": "beer",
-      "title": "Angioletti Brut Italian Cider Bottle ",
-      "price": "£2.75",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.75,
-      "link": "https://groceries.morrisons.com/products/angioletti-brut-italian-cider-bottle/112582105"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
       "title": "Black Sheep Ale 4x440ml",
       "price": "£6.00",
       "promotion": "Buy 2 for £10.50",
@@ -11737,15 +11314,6 @@
       "promotion": "Buy 2 for £6",
       "saving": 0.75,
       "link": "https://groceries.morrisons.com/products/freixnenet-cordon-negro/114055561"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Frome Valley Henney's Dry Cider Bottle ",
-      "price": "£2.75",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.75,
-      "link": "https://groceries.morrisons.com/products/frome-valley-henney-s-dry-cider-bottle/111022085"
     },
     {
       "store": "Asda",
@@ -11802,33 +11370,6 @@
       "link": "https://www.asda.com/groceries/product/x/x/9078705"
     },
     {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Henry Westons Medium Dry British Vintage Cider Bottle   500ml",
-      "price": "£2.75",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.75,
-      "link": "https://groceries.morrisons.com/products/henry-westons-medium-dry-british-vintage-cider-bottle-500ml/111668097"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Henry Westons Medium Dry Cloudy Vintage Cider Bottle   500ml",
-      "price": "£2.75",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.75,
-      "link": "https://groceries.morrisons.com/products/henry-westons-medium-dry-cloudy-vintage-cider-bottle-500ml/111028680"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Henry Westons Medium Dry Vintage Cider Bottle  500ml",
-      "price": "£2.75",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.75,
-      "link": "https://groceries.morrisons.com/products/henry-westons-medium-dry-vintage-cider-bottle-500ml/101527240"
-    },
-    {
       "store": "Asda",
       "category": "beer",
       "title": "Kirkstall Spokane West Coast IPA 330ml",
@@ -11836,15 +11377,6 @@
       "promotion": "ANY 4 FOR 3",
       "saving": 0.75,
       "link": "https://www.asda.com/groceries/product/x/x/9261107"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Krombacher Pils 660ml",
-      "price": "£2.75",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.75,
-      "link": "https://groceries.morrisons.com/products/krombacher-pils-660ml/109414881"
     },
     {
       "store": "Morrisons",
@@ -11866,42 +11398,6 @@
     },
     {
       "store": "Morrisons",
-      "category": "beer",
-      "title": "Old Mout Cider Berries & Cherries Bottle 500ml",
-      "price": "£2.75",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.75,
-      "link": "https://groceries.morrisons.com/products/old-mout-cider-berries-cherries-bottle-500ml/110470273"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Old Mout Cider Kiwi & Lime Cider Bottle 500ml",
-      "price": "£2.75",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.75,
-      "link": "https://groceries.morrisons.com/products/old-mout-cider-kiwi-lime-cider-bottle-500ml/107287718"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Old Mout Mango And Passionfruit Cider 500ml",
-      "price": "£2.75",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.75,
-      "link": "https://groceries.morrisons.com/products/old-mout-mango-and-passionfruit-cider-500ml/115074202"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Old Mout Pineapple & Raspberry Cider Bottle  ",
-      "price": "£2.75",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.75,
-      "link": "https://groceries.morrisons.com/products/old-mout-pineapple-raspberry-cider-bottle/110470222"
-    },
-    {
-      "store": "Morrisons",
       "category": "other",
       "title": "Piccini Memoro Rosso 187ml",
       "price": "£3.00",
@@ -11917,51 +11413,6 @@
       "promotion": "Now £5, Was £5.75",
       "saving": 0.75,
       "link": "https://groceries.morrisons.com/products/san-miguel-4x330ml/114736059"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Sandford Orchards Devon Dry Cider ",
-      "price": "£2.75",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.75,
-      "link": "https://groceries.morrisons.com/products/sandford-orchards-devon-dry-cider/112140905"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Sandford Orchards Devon Mist Cider Bottle ",
-      "price": "£2.75",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.75,
-      "link": "https://groceries.morrisons.com/products/sandford-orchards-devon-mist-cider-bottle/108938551"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Sandford Orchards Devon Red Cider Bottle ",
-      "price": "£2.75",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.75,
-      "link": "https://groceries.morrisons.com/products/sandford-orchards-devon-red-cider-bottle/108938527"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Sandford Orchards Rib Tickler Cider ",
-      "price": "£2.75",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.75,
-      "link": "https://groceries.morrisons.com/products/sandford-orchards-rib-tickler-cider/112127719"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Sandford Orchards Shaky Bridge ",
-      "price": "£2.75",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.75,
-      "link": "https://groceries.morrisons.com/products/sandford-orchards-shaky-bridge/114150955"
     },
     {
       "store": "Asda",
@@ -12016,15 +11467,6 @@
       "promotion": "Buy 2 for £10.50",
       "saving": 0.75,
       "link": "https://groceries.morrisons.com/products/stella-artois-unfiltered-can-4x440ml/113059076"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Thatchers Blood Orange 500ml",
-      "price": "£2.75",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.75,
-      "link": "https://groceries.morrisons.com/products/thatchers-blood-orange-500ml/116142377"
     },
     {
       "store": "Asda",
@@ -12180,24 +11622,6 @@
       "link": "https://www.asda.com/groceries/product/x/x/9220567"
     },
     {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Kopparberg Pear Vintage (ABV 7%)",
-      "price": "£2.70",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.7,
-      "link": "https://groceries.morrisons.com/products/kopparberg-pear-vintage-abv-7/113299820"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Kopparberg Vintage Sweet Apple Cider 500ml",
-      "price": "£2.70",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.7,
-      "link": "https://groceries.morrisons.com/products/kopparberg-vintage-sweet-apple-cider-500ml/114860498"
-    },
-    {
       "store": "Asda",
       "category": "beer",
       "title": "Madri Exceptional Premium Lager Beer Bottle 660ml",
@@ -12349,6 +11773,15 @@
       "promotion": "Buy 4 for £7.50",
       "saving": 0.67,
       "link": "https://groceries.morrisons.com/products/black-sheep-riggwelter-strong-yorkshire-ale-bottle/101577984"
+    },
+    {
+      "store": "Morrisons",
+      "category": "other",
+      "title": "Bowland Brewery Hen Harrier  500ml",
+      "price": "£2.55",
+      "promotion": "Buy 4 for £7.50",
+      "saving": 0.67,
+      "link": "https://groceries.morrisons.com/products/bowland-brewery-hen-harrier-500ml/110148524"
     },
     {
       "store": "Morrisons",
@@ -12684,15 +12117,6 @@
       "link": "https://www.asda.com/groceries/product/x/x/2156392"
     },
     {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Veltins Pilsener 500Ml",
-      "price": "£2.65",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.65,
-      "link": "https://groceries.morrisons.com/products/veltins-pilsener-500ml/116285351"
-    },
-    {
       "store": "Asda",
       "category": "beer",
       "title": "Carlsberg Export Lager Beer Cans 4 x 568ml",
@@ -12736,15 +12160,6 @@
       "promotion": "Buy 4 for £7.50",
       "saving": 0.62,
       "link": "https://groceries.morrisons.com/products/bass-500ml/115981312"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Bowland Brewery Hen Harrier  500ml",
-      "price": "£2.50",
-      "promotion": "Buy 4 for £7.50",
-      "saving": 0.62,
-      "link": "https://groceries.morrisons.com/products/bowland-brewery-hen-harrier-500ml/110148524"
     },
     {
       "store": "Asda",
@@ -12810,24 +12225,6 @@
       "link": "https://www.asda.com/groceries/product/x/x/7324515"
     },
     {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Birrificio Angelo Poretti Italian Lager Beer Bottle",
-      "price": "£2.60",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.6,
-      "link": "https://groceries.morrisons.com/products/birrificio-angelo-poretti-italian-lager-beer-bottle/112386809"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Budweiser Lager Beer bottle ",
-      "price": "£2.60",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.6,
-      "link": "https://groceries.morrisons.com/products/budweiser-lager-beer-bottle/109710073"
-    },
-    {
       "store": "Asda",
       "category": "other",
       "title": "Busby Estate Jammy The Red 1.5 Litres",
@@ -12856,48 +12253,12 @@
     },
     {
       "store": "Morrisons",
-      "category": "beer",
-      "title": "Furstenberg Prem Lager",
-      "price": "£2.60",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.6,
-      "link": "https://groceries.morrisons.com/products/furstenberg-prem-lager/101555996"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Harbour Helles Lager 660ml",
-      "price": "£2.60",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.6,
-      "link": "https://groceries.morrisons.com/products/harbour-helles-lager-660ml/116277562"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Magners Original Cider Bottle",
-      "price": "£2.60",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.6,
-      "link": "https://groceries.morrisons.com/products/magners-original-cider-bottle/101535231"
-    },
-    {
-      "store": "Morrisons",
       "category": "other",
       "title": "Morrisons The Best Toffee Popcorn Martini 125ml",
       "price": "£2.00",
       "promotion": "Buy 5 for £7",
       "saving": 0.6,
       "link": "https://groceries.morrisons.com/products/morrisons-the-best-toffee-popcorn-martini-125ml/116238150"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "San Miguel 620ml",
-      "price": "£2.60",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.6,
-      "link": "https://groceries.morrisons.com/products/san-miguel-620ml/114735996"
     },
     {
       "store": "Asda",
@@ -12916,15 +12277,6 @@
       "promotion": "Buy 5 for £7",
       "saving": 0.6,
       "link": "https://groceries.morrisons.com/products/southern-comfort-lemonade-25cl/116064065"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Stella Artois Premium Lager Beer Bottle",
-      "price": "£2.60",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.6,
-      "link": "https://groceries.morrisons.com/products/stella-artois-premium-lager-beer-bottle/111538647"
     },
     {
       "store": "Morrisons",
@@ -13159,24 +12511,6 @@
       "promotion": "Any 4 for £7",
       "saving": 0.55,
       "link": "https://www.asda.com/groceries/product/x/x/639700"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Rattler Berry Cornish Cyder",
-      "price": "£2.55",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.55,
-      "link": "https://groceries.morrisons.com/products/rattler-berry-cornish-cyder/113447431"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Rattler Pear Cornish Cyder",
-      "price": "£2.55",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.55,
-      "link": "https://groceries.morrisons.com/products/rattler-pear-cornish-cyder/113447482"
     },
     {
       "store": "Morrisons",
@@ -13494,15 +12828,6 @@
       "link": "https://www.asda.com/groceries/product/x/x/9359272"
     },
     {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Budweiser Budvar Beer Bottle",
-      "price": "£2.50",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.5,
-      "link": "https://groceries.morrisons.com/products/budweiser-budvar-beer-bottle/101532823"
-    },
-    {
       "store": "Asda",
       "category": "other",
       "title": "Calafia Moscatel 75cl",
@@ -13591,15 +12916,6 @@
       "promotion": "Now £17, Was £17.50",
       "saving": 0.5,
       "link": "https://groceries.morrisons.com/products/guinness-nitrosurge-10x558ml/114631177"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Gwynt Y Ddraig Welsh Black Dragon Cider   500ml",
-      "price": "£2.50",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.5,
-      "link": "https://groceries.morrisons.com/products/gwynt-y-ddraig-welsh-black-dragon-cider-500ml/101538344"
     },
     {
       "store": "Morrisons",
@@ -13717,51 +13033,6 @@
       "promotion": "Now £9.50, Was £10.00",
       "saving": 0.5,
       "link": "https://www.asda.com/groceries/product/x/x/9449842"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Sandford Orchards Berry Lane Raspberry Cider ",
-      "price": "£2.50",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.5,
-      "link": "https://groceries.morrisons.com/products/sandford-orchards-berry-lane-raspberry-cider/112127604"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Sandford Orchards Fanny's Bramble ",
-      "price": "£2.50",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.5,
-      "link": "https://groceries.morrisons.com/products/sandford-orchards-fanny-s-bramble/114151860"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Sandford Orchards Old Blossom ",
-      "price": "£2.50",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.5,
-      "link": "https://groceries.morrisons.com/products/sandford-orchards-old-blossom/114151085"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Sandford Orchards Red Zero ",
-      "price": "£2.50",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.5,
-      "link": "https://groceries.morrisons.com/products/sandford-orchards-red-zero/114516005"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Sandford Orchards Wilde Cherry ",
-      "price": "£2.50",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.5,
-      "link": "https://groceries.morrisons.com/products/sandford-orchards-wilde-cherry/113899593"
     },
     {
       "store": "Morrisons",
@@ -14270,7 +13541,7 @@
     {
       "store": "Asda",
       "category": "beer",
-      "title": "Morland Old Crafty Hen Oak-Aged Strong Ale 500ml",
+      "title": "Morland Oak-Aged Strong Ale 500ml",
       "price": "£2.17",
       "promotion": "Any 4 for £7",
       "saving": 0.42,
@@ -14707,24 +13978,6 @@
       "promotion": "Now £2.25, Was £2.50",
       "saving": 0.25,
       "link": "https://groceries.morrisons.com/products/heverlee/113861317"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Kopparberg Cherry (Abv 3.4%)",
-      "price": "£2.25",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.25,
-      "link": "https://groceries.morrisons.com/products/kopparberg-cherry-abv-3-4/113639311"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Kopparberg Premium Cider Spiced Apple 500ml",
-      "price": "£2.25",
-      "promotion": "Buy 4 for £8",
-      "saving": 0.25,
-      "link": "https://groceries.morrisons.com/products/kopparberg-premium-cider-spiced-apple-500ml/113300106"
     },
     {
       "store": "Asda",
