@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T12:22:34.641298+00:00",
-  "total": 1610,
+  "updated": "2026-12-19T11:46:27.061053+00:00",
+  "total": 1597,
   "deals": [
     {
       "store": "Asda",
@@ -262,15 +262,6 @@
       "promotion": "Now £20, Was £33",
       "saving": 13.0,
       "link": "https://groceries.morrisons.com/products/johnny-cree-single-malt-scotch-whisky/114213910"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Jura 14 Year Old ",
-      "price": "£44.00",
-      "promotion": "Now £31, Was £44",
-      "saving": 13.0,
-      "link": "https://groceries.morrisons.com/products/jura-14-year-old/112614381"
     },
     {
       "store": "Morrisons",
@@ -714,15 +705,6 @@
       "link": "https://www.asda.com/groceries/product/x/x/9338911"
     },
     {
-      "store": "Morrisons",
-      "category": "spirits",
-      "title": "The Woodsman Blended Scotch Whisky ",
-      "price": "£30.00",
-      "promotion": "Now £20, Was £30",
-      "saving": 10.0,
-      "link": "https://groceries.morrisons.com/products/the-woodsman-blended-scotch-whisky/111555261"
-    },
-    {
       "store": "Asda",
       "category": "spirits",
       "title": "The Woodsman Blended Scotch Whisky 70cl",
@@ -914,15 +896,6 @@
     {
       "store": "Morrisons",
       "category": "spirits",
-      "title": "Jack Daniel's Tennessee Whiskey",
-      "price": "£27.00",
-      "promotion": "Now £18, Was £27",
-      "saving": 9.0,
-      "link": "https://groceries.morrisons.com/products/jack-daniel-s-tennessee-whiskey/101526984"
-    },
-    {
-      "store": "Morrisons",
-      "category": "spirits",
       "title": "Martell VS Fine Cognac",
       "price": "£35.00",
       "promotion": "£26.00 - More Card Price",
@@ -1072,15 +1045,6 @@
       "promotion": "£25.00 - More Card Price",
       "saving": 8.0,
       "link": "https://groceries.morrisons.com/products/ableforth-s-bathtub-gin/113183042"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Buzzballz Biggies Cocktails Berry Cherry Limeade 13.5% Abv  1.75L",
-      "price": "£23.00",
-      "promotion": "Now £15, Was £23",
-      "saving": 8.0,
-      "link": "https://groceries.morrisons.com/products/buzzballz-biggies-cocktails-berry-cherry-limeade-13-5-abv-1-75l/115807955"
     },
     {
       "store": "Morrisons",
@@ -1920,15 +1884,6 @@
       "link": "https://groceries.morrisons.com/products/cockburn-s-lbv/114301768"
     },
     {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Corona Extra Premium Lager Beer Bottles 18 x 330ml",
-      "price": "£20.50",
-      "promotion": "Now £15, Was £20.50",
-      "saving": 5.5,
-      "link": "https://groceries.morrisons.com/products/corona-extra-premium-lager-beer-bottles-18-x-330ml/108723809"
-    },
-    {
       "store": "Asda",
       "category": "spirits",
       "title": "Drambuie Whisky Liqueur, 50cl",
@@ -1936,15 +1891,6 @@
       "promotion": "Now £16.00, Was £21.50",
       "saving": 5.5,
       "link": "https://www.asda.com/groceries/product/x/x/7025791"
-    },
-    {
-      "store": "Morrisons",
-      "category": "spirits",
-      "title": "Glen Moray Single Malt Scotch Whisky",
-      "price": "£25.50",
-      "promotion": "Now £20, Was £25.50",
-      "saving": 5.5,
-      "link": "https://groceries.morrisons.com/products/glen-moray-single-malt-scotch-whisky/101545237"
     },
     {
       "store": "Morrisons",
@@ -2317,15 +2263,6 @@
     },
     {
       "store": "Morrisons",
-      "category": "spirits",
-      "title": "Olmeca Altos 100% Agave Plata Tequila 70cl",
-      "price": "£27.00",
-      "promotion": "Now £22, Was £27",
-      "saving": 5.0,
-      "link": "https://groceries.morrisons.com/products/olmeca-altos-100-agave-plata-tequila-70cl/109637347"
-    },
-    {
-      "store": "Morrisons",
       "category": "beer",
       "title": "Relais Du Roi Principaute D'Orange Rouge 75cl",
       "price": "£13.00",
@@ -2629,15 +2566,6 @@
       "promotion": "Now £17.00, Was £21.50",
       "saving": 4.5,
       "link": "https://www.asda.com/groceries/product/x/x/1814333"
-    },
-    {
-      "store": "Morrisons",
-      "category": "spirits",
-      "title": "Warnink's Advocaat 70cl",
-      "price": "£16.00",
-      "promotion": "Now £11.50, Was £16",
-      "saving": 4.5,
-      "link": "https://groceries.morrisons.com/products/warnink-s-advocaat-70cl/101557908"
     },
     {
       "store": "Asda",
@@ -3010,15 +2938,6 @@
     },
     {
       "store": "Morrisons",
-      "category": "spirits",
-      "title": "Campari Bitters",
-      "price": "£19.75",
-      "promotion": "Now £16, Was £19.75",
-      "saving": 3.75,
-      "link": "https://groceries.morrisons.com/products/campari-bitters/101535400"
-    },
-    {
-      "store": "Morrisons",
       "category": "other",
       "title": "Cockburns Special Reserve",
       "price": "£15.25",
@@ -3220,7 +3139,7 @@
       "category": "spirits",
       "title": "Single Malt Scotch Whisky Exploration Set 3 x 50ml",
       "price": "£8.50",
-      "promotion": "Now £5, Was £8.50 - Online Exclusive",
+      "promotion": "Now £5, Was £8.50",
       "saving": 3.5,
       "link": "https://groceries.morrisons.com/products/single-malt-scotch-whisky-exploration-set-3-x-50ml/114154702"
     },
@@ -6116,7 +6035,7 @@
     {
       "store": "Asda",
       "category": "beer",
-      "title": "Greene King Abbot Rich & Malty Premium Ale 10 x 440ml",
+      "title": "Greene King  Rich & Malty Premium Ale 10 x 440ml",
       "price": "£10.50",
       "promotion": "Now £10.50, Was £12.67",
       "saving": 2.17,
@@ -6421,8 +6340,8 @@
     },
     {
       "store": "Asda",
-      "category": "other",
-      "title": "Kronenbourg 1664 10 x 440ml",
+      "category": "beer",
+      "title": "Kronenbourg 1664 Biere Lager Beer Cans 10 x 440ml",
       "price": "£8.97",
       "promotion": "Now £8.97, Was £11.00",
       "saving": 2.03,
@@ -6562,15 +6481,6 @@
       "promotion": "Now £10.00, Was £12.00",
       "saving": 2.0,
       "link": "https://www.asda.com/groceries/product/x/x/9252804"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Budweiser Lager Beer Bottles 12x300ml",
-      "price": "£12.00",
-      "promotion": "Now £10, Was £12",
-      "saving": 2.0,
-      "link": "https://groceries.morrisons.com/products/budweiser-lager-beer-bottles-12x300ml/109710137"
     },
     {
       "store": "Asda",
@@ -10147,8 +10057,8 @@
     },
     {
       "store": "Asda",
-      "category": "other",
-      "title": "Kronenbourg 1664 18 x 440ml",
+      "category": "beer",
+      "title": "Kronenbourg 1664 Biere Lager Beer Cans 18 x 440ml",
       "price": "£12.00",
       "promotion": "Now £12.00, Was £13.00",
       "saving": 1.0,
@@ -11102,24 +11012,6 @@
     {
       "store": "Morrisons",
       "category": "beer",
-      "title": "Kopparberg Mixed Fruits Cider Cans 4x330ml",
-      "price": "£5.85",
-      "promotion": "Now £5, Was £5.85",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/kopparberg-mixed-fruits-cider-cans-4x330ml/108930648"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Kopparberg Pear Cider 4x330ml",
-      "price": "£5.85",
-      "promotion": "Now £5, Was £5.85",
-      "saving": 0.85,
-      "link": "https://groceries.morrisons.com/products/kopparberg-pear-cider-4x330ml/113043883"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
       "title": "Kopparberg With Strawberry & Lime Cider Cans 4x330ml",
       "price": "£5.85",
       "promotion": "Now £5, Was £5.85",
@@ -11588,7 +11480,7 @@
     {
       "store": "Asda",
       "category": "beer",
-      "title": "Tiger Asian Lager Beer Bottle 640ml",
+      "title": "Tiger Asian Lager Beer 640ml Bottle",
       "price": "£2.72",
       "promotion": "Any 5 for £10",
       "saving": 0.72,
@@ -12964,8 +12856,8 @@
     },
     {
       "store": "Asda",
-      "category": "other",
-      "title": "Kronenbourg 1664 Bière Blonde 660ml",
+      "category": "beer",
+      "title": "Kronenbourg 1664 Biere Lager Beer Bottle 660ml",
       "price": "£1.97",
       "promotion": "Now £1.97, Was £2.47",
       "saving": 0.5,
@@ -14050,15 +13942,6 @@
       "promotion": "Any 4 for £7",
       "saving": 0.25,
       "link": "https://www.asda.com/groceries/product/x/x/1095567"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Thatchers Zero Cider 4x440ml",
-      "price": "£4.00",
-      "promotion": "Buy 2 for £7.50",
-      "saving": 0.25,
-      "link": "https://groceries.morrisons.com/products/thatchers-zero-cider-4x440ml/113789458"
     },
     {
       "store": "Morrisons",
