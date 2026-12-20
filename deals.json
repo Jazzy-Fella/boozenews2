@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T11:46:27.061053+00:00",
-  "total": 1597,
+  "updated": "2026-12-20T11:53:49.458722+00:00",
+  "total": 1598,
   "deals": [
     {
       "store": "Asda",
@@ -289,6 +289,15 @@
       "promotion": "£23.00 - More Card Price",
       "saving": 13.0,
       "link": "https://groceries.morrisons.com/products/tamnavulin-sherry-cask-single-malt-scotch-whisky/111659431"
+    },
+    {
+      "store": "Morrisons",
+      "category": "spirits",
+      "title": "Whitley Neill Pink Gin 41.3%  1L",
+      "price": "£33.00",
+      "promotion": "Now £20 Was £33 - Online Exclusive",
+      "saving": 13.0,
+      "link": "https://groceries.morrisons.com/products/whitley-neill-pink-gin-41-3-1l/116662111"
     },
     {
       "store": "Asda",
@@ -2091,15 +2100,6 @@
       "link": "https://groceries.morrisons.com/products/fundador-fine-brandy-sherry-cask-1l/115064725"
     },
     {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Sourz Lemon & Lime ",
-      "price": "£11.75",
-      "promotion": "Now £6.50, Was £11.75",
-      "saving": 5.25,
-      "link": "https://groceries.morrisons.com/products/sourz-lemon-lime/115460154"
-    },
-    {
       "store": "Asda",
       "category": "beer",
       "title": "Coors Lager Beer Bottle 18 x 330ml",
@@ -3727,6 +3727,15 @@
       "promotion": "£16.00 - More Card Price",
       "saving": 3.0,
       "link": "https://groceries.morrisons.com/products/bacardi-carta-blanca-superior-white-rum/101530449"
+    },
+    {
+      "store": "Morrisons",
+      "category": "spirits",
+      "title": "Bankhall Whisky Blackberry Liquer 32% 70cl",
+      "price": "£18.00",
+      "promotion": "Now £15 Was £18 - Online Exclusive",
+      "saving": 3.0,
+      "link": "https://groceries.morrisons.com/products/bankhall-whisky-blackberry-liquer-32-70cl/116663421"
     },
     {
       "store": "Asda",
