@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T13:47:33.782321+00:00",
-  "total": 1567,
+  "updated": "2026-12-23T13:29:16.519816+00:00",
+  "total": 1562,
   "deals": [
     {
       "store": "Asda",
@@ -824,7 +824,7 @@
     {
       "store": "Asda",
       "category": "spirits",
-      "title": "Remy Martin VSOP Cognac Fine Champagne | 2026 Limited Edition | Centaur Constellation | 70cl",
+      "title": "Remy Martin VSOP Cognac Fine Champagne 70cl",
       "price": "£35.00",
       "promotion": "Now £35.00, Was £44.50",
       "saving": 9.5,
@@ -1158,7 +1158,7 @@
       "store": "Morrisons",
       "category": "spirits",
       "title": "Au Vodka Party Pack 8x330ml",
-      "price": "£17.50",
+      "price": "£15.00",
       "promotion": "Now £10, Was £17.50",
       "saving": 7.5,
       "link": "https://groceries.morrisons.com/products/au-vodka-party-pack-8x330ml/113758168"
@@ -2930,15 +2930,6 @@
     {
       "store": "Morrisons",
       "category": "other",
-      "title": "White Claw Hard Seltzer Variety Pack Version 2 (8 x 330ml)",
-      "price": "£13.75",
-      "promotion": "Now £10, Was £13.75",
-      "saving": 3.75,
-      "link": "https://groceries.morrisons.com/products/white-claw-hard-seltzer-variety-pack-version-2-8-x-330ml/114704031"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
       "title": "Moillard Bourgogne Gamay ",
       "price": "£14.50",
       "promotion": "Buy 6 Save 25% - More Card Price",
@@ -3340,15 +3331,6 @@
       "promotion": "ANY 4 FOR 3",
       "saving": 3.25,
       "link": "https://www.asda.com/groceries/product/x/x/9340407"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Mahou Beer Bottles 12x330ml",
-      "price": "£15.25",
-      "promotion": "Now £12, Was £15.25",
-      "saving": 3.25,
-      "link": "https://groceries.morrisons.com/products/mahou-beer-bottles-12x330ml/112386497"
     },
     {
       "store": "Morrisons",
@@ -3772,6 +3754,15 @@
       "promotion": "Any 2 for £20",
       "saving": 3.0,
       "link": "https://www.asda.com/groceries/product/x/x/7637074"
+    },
+    {
+      "store": "Morrisons",
+      "category": "spirits",
+      "title": "Disaronno Originale 1L",
+      "price": "£23.00",
+      "promotion": "Now £20, Was £23",
+      "saving": 3.0,
+      "link": "https://groceries.morrisons.com/products/disaronno-originale-1l/116070545"
     },
     {
       "store": "Morrisons",
@@ -7457,15 +7448,6 @@
     {
       "store": "Morrisons",
       "category": "other",
-      "title": "Bud Light 18x440ml Cans",
-      "price": "£12.50",
-      "promotion": "Now £11, Was £12.50",
-      "saving": 1.5,
-      "link": "https://groceries.morrisons.com/products/bud-light-18x440ml-cans/113371289"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
       "title": "Campaneo Old Vines Garnacha",
       "price": "£7.50",
       "promotion": "Buy 2 for £12",
@@ -7646,15 +7628,6 @@
     {
       "store": "Morrisons",
       "category": "other",
-      "title": "Morrison The Best Blood Orange Bucks Fizz 75cl",
-      "price": "£6.00",
-      "promotion": "Buy 6 Save 25% - More Card Price",
-      "saving": 1.5,
-      "link": "https://groceries.morrisons.com/products/morrison-the-best-blood-orange-bucks-fizz-75cl/115380200"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
       "title": "Morrisons Hugo Spritz 75cl",
       "price": "£6.00",
       "promotion": "Buy 2 for £9",
@@ -7669,15 +7642,6 @@
       "promotion": "Buy 6 Save 25% - More Card Price",
       "saving": 1.5,
       "link": "https://groceries.morrisons.com/products/morrisons-peach-bellini-cocktail-collection-75cl/115383953"
-    },
-    {
-      "store": "Morrisons",
-      "category": "other",
-      "title": "Morrisons The Best Spiced Apple Bucks Fizz 75cl",
-      "price": "£6.00",
-      "promotion": "Buy 6 Save 25% - More Card Price",
-      "saving": 1.5,
-      "link": "https://groceries.morrisons.com/products/morrisons-the-best-spiced-apple-bucks-fizz-75cl/116288309"
     },
     {
       "store": "Morrisons",
@@ -10012,15 +9976,6 @@
     },
     {
       "store": "Asda",
-      "category": "other",
-      "title": "Zubrowka 1L",
-      "price": "£18.00",
-      "promotion": "Now £18.00, Was £19.00",
-      "saving": 1.0,
-      "link": "https://www.asda.com/groceries/product/x/x/6747650"
-    },
-    {
-      "store": "Asda",
       "category": "spirits",
       "title": "Bacardi Mojito Premix Rum Cocktail, 25cl",
       "price": "£1.74",
@@ -10967,11 +10922,29 @@
     {
       "store": "Morrisons",
       "category": "other",
+      "title": "Morrison The Best Blood Orange Bucks Fizz 75cl",
+      "price": "£3.00",
+      "promotion": "Buy 6 Save 25% - More Card Price",
+      "saving": 0.75,
+      "link": "https://groceries.morrisons.com/products/morrison-the-best-blood-orange-bucks-fizz-75cl/115380200"
+    },
+    {
+      "store": "Morrisons",
+      "category": "other",
       "title": "Morrisons Bucks Fizz 75cl",
       "price": "£3.00",
       "promotion": "Now £2.25, Was £3",
       "saving": 0.75,
       "link": "https://groceries.morrisons.com/products/morrisons-bucks-fizz-75cl/112091947"
+    },
+    {
+      "store": "Morrisons",
+      "category": "other",
+      "title": "Morrisons The Best Spiced Apple Bucks Fizz 75cl",
+      "price": "£3.00",
+      "promotion": "Buy 6 Save 25% - More Card Price",
+      "saving": 0.75,
+      "link": "https://groceries.morrisons.com/products/morrisons-the-best-spiced-apple-bucks-fizz-75cl/116288309"
     },
     {
       "store": "Morrisons",
@@ -11224,6 +11197,15 @@
       "promotion": "Buy 2 for £10.50",
       "saving": 0.7,
       "link": "https://groceries.morrisons.com/products/san-miguel-4x440ml/114736024"
+    },
+    {
+      "store": "Asda",
+      "category": "beer",
+      "title": "Tomos Watkin Cwrw Haf Summer Ale 500ml",
+      "price": "£2.45",
+      "promotion": "Any 4 for £7",
+      "saving": 0.7,
+      "link": "https://www.asda.com/groceries/product/x/x/9403551"
     },
     {
       "store": "Asda",
@@ -11863,15 +11845,6 @@
       "promotion": "Now £5.15, Was £5.75",
       "saving": 0.6,
       "link": "https://groceries.morrisons.com/products/strongbow-dark-fruit-cider-cans-4x440ml/105687814"
-    },
-    {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Thatchers Gold   Cider 4.8% 4x440ml",
-      "price": "£5.25",
-      "promotion": "Now £4.65, Was £5.25",
-      "saving": 0.6,
-      "link": "https://groceries.morrisons.com/products/thatchers-gold-cider-4-8-4x440ml/105613583"
     },
     {
       "store": "Morrisons",
@@ -12621,15 +12594,6 @@
       "link": "https://groceries.morrisons.com/products/mcguigan-black-label-red/105765270"
     },
     {
-      "store": "Morrisons",
-      "category": "beer",
-      "title": "Modelo Beer Bottles 4 x 355ml",
-      "price": "£6.25",
-      "promotion": "Now £5.75, Was £6.25",
-      "saving": 0.5,
-      "link": "https://groceries.morrisons.com/products/modelo-beer-bottles-4-x-355ml/113917368"
-    },
-    {
       "store": "Asda",
       "category": "other",
       "title": "Mucho Más 75cl",
@@ -12700,15 +12664,6 @@
       "promotion": "Now £4.50, Was £5",
       "saving": 0.5,
       "link": "https://groceries.morrisons.com/products/strongbow-original-cider-cans-4x440ml/111039274"
-    },
-    {
-      "store": "Asda",
-      "category": "beer",
-      "title": "Thatchers Blood Orange Fruit Cider 4 x 440ml",
-      "price": "£4.50",
-      "promotion": "Now £4.50, Was £5.00",
-      "saving": 0.5,
-      "link": "https://www.asda.com/groceries/product/x/x/7286639"
     },
     {
       "store": "Asda",
